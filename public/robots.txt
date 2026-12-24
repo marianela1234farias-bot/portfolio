@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://portfolio.marianela1234farias.workers.dev/sitemap.xml

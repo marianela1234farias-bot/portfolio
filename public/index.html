@@ -36,11 +36,11 @@ a.af:hover{rotate:0deg;scale:1.03;z-index:2}
 .k4{display:grid;grid-template-rows:minmax(0,1fr) auto auto;padding:0 0 4%;gap:2.4%}.k4 h2,.k4 small{padding:0 4cqw}
 .k5{background:#fff;padding:3.4%}.k6{padding:4%;display:flex;flex-direction:column;justify-content:space-between}
 .no{padding:5%;display:flex;flex-direction:column;justify-content:space-between}.no p{margin:0 0 .7em;font-size:max(15px,4.1cqw);line-height:1.35}.no p:last-child{margin:0}
-.af.se,.af.an{container-type:inline-size;height:auto}.se{padding:clamp(8px,1.4cqw,18px) 4cqw;text-align:center}.se h2{font-size:clamp(46px,7cqw,88px);white-space:nowrap}
+.af.se,.af.an{container-type:inline-size;height:auto}.se{padding:7px 4cqw;text-align:center}.se h2{font-size:clamp(32px,3.4cqw,46px);white-space:nowrap}
 .an{gap:18px}.an h1,.an h2{font-size:20cqw}.an p{font-size:17px}
-@media(min-width:700px){.an{padding:2.4% 3%}.an h1{font-size:9cqw;display:flex;gap:.22em}.an h1 span{font-size:1em!important}.an div{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 32px}.an p{margin:0}.an h2{font-size:7cqw}}
-@media(max-width:699px){#pared{--gap:8px;padding:12px 12px 84px}.se{padding:5px}.se h2{font-size:34px}
-.an{gap:10px;padding:14px 16px}.an h1{font-size:13.4cqw;display:flex;gap:.2em}.an h1 span{font-size:1em!important}.an h2{font-size:44px}.an p{font-size:15px;margin:0 0 .4em}
+@media(min-width:700px){.an{padding:1.6% 2.4%}#inicio{flex-direction:row;align-items:flex-end}#inicio>div{display:block}.an h1{font-size:6cqw;display:flex;gap:.22em}.an h1 span{font-size:1em!important}.an div{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 32px}.an p{margin:0}.an h2{font-size:7cqw}}
+@media(max-width:699px){#pared{--gap:8px;padding:12px 12px 84px}.se{padding:4px}.se h2{font-size:26px}
+.an{gap:6px;padding:12px 14px}.an h1{font-size:11cqw;display:flex;gap:.2em}.an h1 span{font-size:1em!important}.an h2{font-size:44px}.an p{font-size:15px;margin:0 0 .4em}
 }
 /* trabajemos juntos */
 #flota{position:fixed;z-index:6;right:16px;bottom:72px;width:264px;background:#ffd028;color:#111;box-shadow:0 6px 18px #0007}
@@ -507,7 +507,7 @@ const af=([f,t,y,u,k,c,,p])=>{const [h,s]=ti(t,{0:36,1:27,2:34,3:24,4:29,6:48}[k
  const cu=k===0?`${i}<div class="tt">${H+m}</div>`:k===1||k===3?H+i+m:k===5?i:k===6?H+m:i+H+m;
  return `<${tag} class="af k${k}" style="${es(c)};--s:${s}cqw">${cu}</${tag.split(' ')[0]}>`};
 const no=(id,c,t,s,x,an)=>`<section class="af no${an?' an':''}" ${id?`id="${id}"`:''} style="${es(c)}"><h2${an?'':` style="--s:${s}cqw"`}>${t}</h2><div>${x}</div></section>`;
-$('pared').innerHTML=`<header class="af no an" id="inicio" style="--f:#ff8dbd;--t:#b30f3c;--a:-.3deg"><h1><span>Marianela</span><span style="font-size:1.42em">Farias</span></h1><div><p>Fotógrafa y realizadora audiovisual. Cubro recitales, festivales y deportes, y hago contenido para marcas.</p><p>Rafaela, Santa Fe. Seguí bajando.</p></div></header>`+
+$('pared').innerHTML=`<header class="af no an" id="inicio" style="--f:#ff8dbd;--t:#b30f3c;--a:-.3deg"><h1><span>Marianela</span><span style="font-size:1.42em">Farias</span></h1><div><p>Fotógrafa y realizadora audiovisual</p></div></header>`+
 D.map(([id,t,c,l])=>`<section class="sec" id="${id}"><div class="af se" style="--f:${C[c][1]};--t:${C[c][0]};--a:${(ang()/4).toFixed(2)}deg"><h2>${t}</h2><div class="fl" hidden>${[[-1,"Volver en","M20 5 9 16l11 11"],[1,"Ver más de","m12 5 11 11-11 11"]].map(([d,x,g])=>`<button type="button" data-d="${d}" aria-label="${x} ${t}"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="${g}"/></svg></button>`).join("")}</div></div><div class="gri" aria-label="${t}">${l.map(af).join('')}</div></section>`).join('')+
 `<div id="fin"><article class="af k0" id="yo" style="${es('ne')};--s:17.6cqw"><img src="img/marian-5571.jpg" alt="Marianela con una bengala de humo rojo" loading="lazy"><div class="tt"><h2><span>Licenciada</span></h2><small>Yo, el 17 de diciembre de 2026</small></div></article>`+
 no('','am','Sobre mí',21,`<p>Soy licenciada en Medios Audiovisuales y Digitales por la Universidad Nacional de Rafaela. Trabajo en Comunicación de la universidad, con NC Producciones y por mi cuenta.</p><p>También estudié doce años en la escuela de música Remo Pignoni, y hablo italiano.</p><p><a href="#cv">Ver mi CV</a></p>`)+

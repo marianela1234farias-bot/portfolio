@@ -2,7 +2,8 @@
 # Con esto, herramientas/paginas.mjs arma la página propia de cada proyecto (/nombre/) cada vez que se publica.
 #
 # Cada proyecto empieza con "#nombre-de-la-galería | subtítulo". Después:
-#   X            fuera de Google: galerías con nenes, o donde no está claro si son menores
+#   X            fuera de Google: hay chicos de otras familias o no está claro si son menores.
+#                Las 12 de Paloma, bautismos, Cumpleaños, etc. van a Google porque Marian lo eligió (26/12/2026)
 #   P            la foto del afiche tiene nenes: el proyecto va a Google, esa portada no
 #   T título     hasta 60 caracteres
 #   D descripción    hasta 160 caracteres
@@ -1659,7 +1660,6 @@ D Retratos artísticos de la flautista Guillermina Lamy en el bosque, 2026: velo
 8 Mujer con velo y vestido en movimiento
 
 #paloma-1 | Retratos infantiles y danza
-X
 T Paloma: retratos y danza
 D Retratos de Paloma al atardecer y en su muestra de danza, 2025: fotografía infantil con luz natural y de escenario.
 1 Nena de espaldas mientras la peinan
@@ -1761,7 +1761,6 @@ D Sesión de fotos de embarazo al aire libre, 2025: una pareja, la ecografía y 
 27 Pareja abrazada a contraluz
 
 #bailarina | Retratos infantiles
-X
 T Bailarina: retratos infantiles
 D Retratos de una nena con tutú rosa, 2024: fotografía infantil al aire libre, con baile y sonrisas.
 1 Nena con tutú rosa y los brazos en alto
@@ -1815,7 +1814,6 @@ D Retratos de la flautista Guillermina Lamy en el bosque, 2026: vestido estampad
 34 Mujer arrodillada con la mano en la mejilla
 
 #halloween | Retratos infantiles
-X
 T Halloween: retratos infantiles
 D Retratos de una nena disfrazada de bruja para Halloween, 2024: sombrero violeta, escoba y maquillaje.
 1 Nena disfrazada de bruja de noche
@@ -1866,7 +1864,6 @@ D Fotos de la pedida de casamiento de Juan y Mica, 2026: la sorpresa, el anillo,
 33 Pareja baila, en movimiento
 
 #paloma | Retratos infantiles
-X
 T Paloma: retratos infantiles
 D Retratos de Paloma al sol, 2025: fotografía infantil espontánea, con luz natural.
 1-3 Nena con rodetes juega en la vereda
@@ -1875,7 +1872,6 @@ D Retratos de Paloma al sol, 2025: fotografía infantil espontánea, con luz nat
 6 Nena dibuja con tiza en la vereda
 
 #dia-de-la-tradicion | Retratos infantiles
-X
 T Día de la Tradición: retratos infantiles
 D Retratos de una nena vestida de paisana para el Día de la Tradición, 2025: pollera roja, trenzas y luz de tarde.
 1 Nena mientras la peinan
@@ -1915,7 +1911,6 @@ D Sesión de fotos del Dúo Lamy Sánchez al aire libre, 2026: vestido turquesa,
 24 Flautista posa con la flauta vertical
 
 #4-anos-de-paloma | Retratos infantiles
-X
 T 4 años de Paloma: retratos infantiles
 D Retratos de Paloma por sus 4 años, 2025: fotografía infantil y familiar en la plaza, con luz de tarde.
 1 Nena acostada en la vereda
@@ -1932,7 +1927,6 @@ D Retratos de Paloma por sus 4 años, 2025: fotografía infantil y familiar en l
 14 Nena le da un beso a un hombre
 
 #calesita | Retratos infantiles
-X
 T Calesita: retratos infantiles
 D Fotos de una nena en la calesita, 2024: luces violetas, caballitos y juegos de noche.
 1-2 Nena en un caballito de la calesita
@@ -1966,7 +1960,6 @@ D Retratos del Dúo Lamy Sánchez en un banco del bosque, 2026: flauta, guitarra
 18 Dúo abrazado con la guitarra
 
 #paloma-2 | Retratos infantiles
-X
 T Paloma: retratos con burbujas
 D Retratos de Paloma jugando con burbujas, 2025: fotografía infantil espontánea, con luz natural.
 1-5 Nena juega con una pistola de burbujas
@@ -2095,7 +2088,6 @@ D Fotos de Gaming West 3 en la Universidad Nacional de Rafaela, 2025: cosplay, v
 65 Desfile de cosplay: personaje con pico de cuervo
 
 #5-anos-de-paloma | Cumpleaños infantil
-X
 T 5 años de Paloma: fotos de cumpleaños
 D Fotos del cumpleaños de 5 de Paloma, 2026: juegos, torta, familia y amigos. Fotografía de cumpleaños infantiles.
 1-9 Nena con campera negra y pollera violeta posa en la vereda
@@ -2280,7 +2272,6 @@ D Fotos del Día de la Limonada en la Universidad Nacional de Rafaela, 2025: est
 40 Foto grupal de todos los participantes
 
 #bautismo | Bautismo
-X
 T Bautismo: fotografía de bautismos
 D Fotos de un bautismo, 2026: la ceremonia, la familia y los detalles. Fotografía de eventos familiares.
 1-3 Mujer con su beba en brazos en la iglesia
@@ -2489,7 +2480,6 @@ D Fotos del Hackathon 2025 en la Universidad Nacional de Rafaela: equipos que tr
 20 Participantes y jurado en el aula
 
 #cumpleanos | Cumpleaños
-X
 T Cumpleaños: fotografía de eventos familiares
 D Fotos de un cumpleaños en un salón de juegos, 2024: torta, amigos, arcade y pool. Fotografía de eventos familiares.
 1 Cumpleañera con una nena en brazos junto a la torta
@@ -2601,7 +2591,6 @@ D Registro fotográfico del primer Taller STEM en la Universidad Nacional de Raf
 13 Alumnas y docente siguen una explicación
 
 #bautismo-julian | Bautismo
-X
 T Bautismo de Julián: fotografía de bautismos
 D Fotos del bautismo de Julián, 2026: la ceremonia en la iglesia, el agua, la familia y los retratos al aire libre.
 1-2 Mamá y papá con el bebé dormido en la iglesia

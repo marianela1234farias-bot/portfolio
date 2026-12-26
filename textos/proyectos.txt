@@ -1596,7 +1596,7 @@ D Fotos de la recibida de Cata Pavletich en la Universidad Nacional de Rafaela, 
 
 #recibida-de-mica-chiaraviglio | Recibida
 T Recibida de Mica Chiaraviglio: fotos de graduación
-D Fotos de la recibida de Mica Chiaraviglio, Licenciada en Industrias Alimentarias, en la UNRaf, 2025: espuma, humo de color y amigos.
+D Fotos de la recibida de Mica Chiaraviglio, Licenciada en Industrias Alimentarias, en la Universidad Nacional de Rafaela, 2025: espuma y amigos.
 1 Graduada abre los brazos cubierta de espuma
 2 Graduada con cartel Decime licenciada frente a la UNRaf
 3 Graduada se ríe mientras le tiran harina
@@ -1608,7 +1608,7 @@ D Fotos de la recibida de Mica Chiaraviglio, Licenciada en Industrias Alimentari
 
 #pablo-peralta-y-dana-dominguez | Recibida
 T Recibida de Pablo y Dana: fotos de graduación
-D Fotos de la recibida de Pablo Peralta y Dana Dominguez en la UNRaf, 2026: la defensa, los abrazos con la familia y el festejo con pintura.
+D Fotos de la recibida de Pablo Peralta y Dana Dominguez en la Universidad Nacional de Rafaela, 2026: la defensa, los abrazos y el festejo.
 1 Aula durante la presentación final
 2 Dos estudiantes esperan junto a la puerta
 3 Graduados posan con el jurado

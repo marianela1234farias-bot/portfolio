@@ -157,6 +157,7 @@ const D=[
 ["sueno-1","Sueño|Celeste|Femenino","Día 1, 2025","sueno-celeste-femenino-1-fotografia-deportiva",0,"ne",1,"55% 50%"],
 ["liga-5","Liga Uni-|versitaria","Vóley, 2024","liga-universitaria-fotografia-deportiva-4",4,"ro",0],
 ["maira-00","Maira|Sánchez","2026","maira-sanchez-fotografia",1,"ve",0],
+["videos-04","Atlético|Femenino","2026","presentacion-indumentaria-video",4,"am",0],
 ["liga-1","Liga Uni-|versitaria","Fútbol, 2024","liga-universitaria-fotografia-deportiva",4,"cr",0],
 ["liga-2","Liga Uni-|versitaria","Fútbol, 2024","liga-universitaria-fotografia-deportiva-1",1,"ve",0],
 ["los-angeles-blanco-2","Los Ángeles|Blanco","2026","los-angeles-blanco-boxeo-fotografia",4,"nb",1,"50% 50%"],
@@ -166,6 +167,7 @@ const D=[
 ["sueno-2","Sueño|Celeste|Femenino","Día 2, 2025","sueno-celeste-femenino-2-fotografia-deportiva",1,"ro",0,"40% 50%"],
 ["liga-3","Liga Uni-|versitaria","Fútbol, 2024","liga-universitaria-fotografia-deportiva-2",4,"am",0],
 ["sueno-3","Sueño|Celeste|Femenino","Día 3, 2025","sueno-celeste-femenino-3-fotografia-deportiva",4,"na",0,"45% 50%"],
+["v-reels","Atlético|Femenino","2026","atletico-de-rafaela-femenino-reels",1,"cr",0,"50% 50%"],
 ["maira-sanchez-boxeo","Maira Sánchez|Boxeo","2026","maira-sanchez-boxeo-fotografia",4,"bl",1,"45% 40%"],
 ["liga-4","Liga Uni-|versitaria","Fútbol, 2024","liga-universitaria-fotografia-deportiva-3",1,"rj",0],
 ["drift-09","Drift|Vikingos","2025","drift-vikingos-fotografia",3,"am",0,"62% 50%"],
@@ -232,8 +234,8 @@ const D=[
 ["videos-04","Atlético|Femenino","2026","presentacion-indumentaria-video",4,"ve",1],
 ["cerave","CeraVe","2026","cerave",4,"ve",0,"50% 75%"],
 ["videos-07","10 años|UNRaf","2025","10-anos-unraf-video-institucional",4,"cr",0],
-["ugc-02","La Roche-|Posay","2026","la-roche-posay",1,"ro",1],
-["videos-03","Smalltown|boy","2026","smalltown-boy-produccion-audiovisual",0,"ne",0,"62% 50%"],
+["videos-03","Smalltown|boy","2026","smalltown-boy-produccion-audiovisual",0,"ne",1,"62% 50%"],
+["ugc-02","La Roche-|Posay","2026","la-roche-posay",1,"ro",0],
 ["videos-14","Joker","2024","joker-x-las-tipas-video",1,"rj",0],
 ["v-harlem","Harlem|Festival","2025","harlem-festival-video-resumen",4,"rj",1,"70% 30%"],
 ["v-noche","Noche de las|Universidades","2024","noche-de-las-universidades-video",4,"na",0,"50% 30%"],
@@ -554,6 +556,7 @@ if(location.hash==='#ped')abre(true);else if(location.hash)requestAnimationFrame
 let act=-1;const marca=()=>{let k=-1;if($('pared').hidden){k=ob?.u==='cv'?S.findIndex(s=>s[0]==='yo'):S.findIndex(s=>D.some(d=>d[0]===s[0]&&d[3].some(a=>a[3]===ob?.u)));if(k===act)return;act=k;nv.forEach((a,i)=>a.classList.toggle('on',i===k));return}els.forEach((e,i)=>{if(e.getBoundingClientRect().top<=innerHeight*.35)k=i});if(scrollY+innerHeight>document.documentElement.scrollHeight-4)k=els.length-1;if(k===act)return;act=k;nv.forEach((a,i)=>a.classList.toggle('on',i===k));$('nav').scrollTo({left:nv[k]?nv[k].offsetLeft-60:0,behavior:quieto?'instant':'smooth'})};
 addEventListener('scroll',marca,{passive:true});
 // abrir una galería: filas parejas, y al tocar una foto o un video se ve grande y se pasa deslizando
+let desde='';document.addEventListener('click',e=>{const g=e.target.closest('.gri');if(g)desde=g.parentNode.id},true);const deSec=u=>{const l=D.filter(s=>s[3].some(a=>a[3]===u));return l.find(s=>s[0]===desde)||l[0]};
 let ob=null,yo=0,ph='',xs=[],vuelve=null;const tiras=()=>[...document.querySelectorAll('.gri')],ico=d=>`<svg viewBox="0 0 20 20" aria-hidden="true"><path d="${d}"/></svg>`;
 const reparte=(R,W,H)=>{const n=R.length,c=[0],k=[0];for(let i=1;i<=n;i++){c[i]=1/0;for(let j=Math.max(0,i-9);j<i;j++){let t=0;for(let q=j;q<i;q++)t+=R[q];const v=c[j]+(i-j)*(W/t-H)**2;if(v<c[i]-1){c[i]=v;k[i]=j}}}const f=[];for(let i=n;i>0;i=k[i])f.unshift([k[i],i]);return f};
 const pone=()=>{if(!ob?.g)return;const [n,,L,C=[],K=C.map(()=>1),T={}]=ob.g,W=$('filas').clientWidth,R=L.map(x=>isNaN(x)?x[1]>0&&x.pop?x[1]:9/16:x),m=K.reduce((a,b)=>a+b,0);if(!W)return;let k=0;const H=W<700?W*.72:W<1100?400:480;
@@ -568,9 +571,9 @@ const verCV=()=>{$('pared').hidden=true;const O=$('obra');O.hidden=false;O.style
  const w=$('hoja').attachShadow({mode:'open'});w.append($('cvt').content.cloneNode(true));requestAnimationFrame(()=>scrollTo({top:0,behavior:'instant'}))};
 const ruta=()=>{const q=location.hash.slice(1),u=Object.keys(G).find(k=>G[k][0]===q);if($('visor').open)$('visor').close();
  if(q==='cv'){if(!ob){yo=scrollY;xs=tiras().map(g=>g.scrollLeft)}ob={u:'cv'};verCV();return}
- if(u){if(!ob){yo=scrollY;xs=tiras().map(g=>g.scrollLeft)}const s=D.find(s=>s[3].some(a=>a[3]===u)),a=s[3].find(a=>a[3]===u);ob={u,g:G[u]};$('pared').hidden=true;const O=$('obra');O.hidden=false;O.style.cssText=es(a[5]);
+ if(u){if(!ob){yo=scrollY;xs=tiras().map(g=>g.scrollLeft)}const s=deSec(u),a=s[3].find(a=>a[3]===u);ob={u,g:G[u]};$('pared').hidden=true;const O=$('obra');O.hidden=false;O.style.cssText=es(a[5]);
   O.innerHTML=`<a href="#${s[0]}">${ico('m13 3-7 7 7 7')}${s[1]}</a><header class="${LUG[G[u][0]]?'lu'+(/[^|\s]{11}/.test((s[3].find(b=>b[3]===u)||a)[1].replaceAll('-|',''))?' lg':''):''}"><div><h1>${(a[1]||s[3].find(b=>b[3]===u&&b[1])[1]).replace('Roche-|','Roche-').replace('-|','').replaceAll('|',' ')}</h1><p>${G[u][1]}</p></div>${ubi(LUG[G[u][0]])}</header><div id="filas"></div>`;pone();document.title=O.querySelector('h1').textContent+', Marianela Farias';scrollTo({top:0,behavior:'instant'})}
- else if(ob){const s=ob.u==='cv'?['yo']:D.find(s=>s[3].some(a=>a[3]===ob.u));ob=null;$('obra').hidden=true;$('pared').hidden=false;document.title='Marianela Farias';tiras().forEach((g,i)=>g.scrollTo({left:xs[i]||0,behavior:'instant'}));const e=q&&$(q);if(yo&&(q===ph||q===s[0]))scrollTo({top:yo,behavior:'instant'});else if(e)e.scrollIntoView({behavior:'instant'})}
+ else if(ob){const s=ob.u==='cv'?['yo']:deSec(ob.u);ob=null;$('obra').hidden=true;$('pared').hidden=false;document.title='Marianela Farias';tiras().forEach((g,i)=>g.scrollTo({left:xs[i]||0,behavior:'instant'}));const e=q&&$(q);if(yo&&(q===ph||q===s[0]))scrollTo({top:yo,behavior:'instant'});else if(e)e.scrollIntoView({behavior:'instant'})}
  if(!u)ph=q;marca()};
 if(location.hash!=='#cv'&&!Object.values(G).some(g=>'#'+g[0]===location.hash))ph=location.hash.slice(1);
 addEventListener('hashchange',ruta);addEventListener('resize',()=>{if(ob?.g&&$('filas').clientWidth!==ob.w){ob.w=$('filas').clientWidth;pone()}});

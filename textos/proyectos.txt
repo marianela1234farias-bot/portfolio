@@ -1,0 +1,3054 @@
+# Textos para Google: título y descripción de cada proyecto, y una descripción por foto o video.
+# Con esto, herramientas/paginas.mjs arma la página propia de cada proyecto (/nombre/) cada vez que se publica.
+#
+# Cada proyecto empieza con "#nombre-de-la-galería | subtítulo". Después:
+#   X            fuera de Google: galerías con nenes, o donde no está claro si son menores
+#   P            la foto del afiche tiene nenes: el proyecto va a Google, esa portada no
+#   T título     hasta 60 caracteres
+#   D descripción    hasta 160 caracteres
+#   7 texto      descripción de la foto 7 ("7-9 texto" para varias seguidas)
+#   7 !texto     se describe, pero esa foto no va a Google porque hay nenes
+#
+# Un proyecto que no está acá se ve igual en la página, pero no aparece en Google.
+# Escribir solo lo que se ve en la foto: sin inventar nombres, lugares ni años.
+
+#la-joaqui | La Joaqui en vivo, Harlem Festival
+T La Joaqui en el Harlem Festival, Santa Fe
+D Fotos de La Joaqui en vivo en el Harlem Festival de Santa Fe, en 2025: el show, los bailarines y las luces rojas del escenario.
+1 Cantante de perfil con el micrófono y luz roja de fondo
+2 Cantante entre dos bailarines, mirando a cámara
+3 Cantante con anteojos de sol y la mano en la cabeza, bajo luz roja
+4 Cantante sentada en el escenario con su cuerpo de baile
+5 Cantante de perfil con el micrófono, envuelta en luz blanca
+6 Cantante de pie en el escenario, con humo y luz roja
+7 Coreografía con dos bailarines, en blanco y negro
+8 Cantante de perfil a contraluz, con luz roja
+
+#sabores-del-sol | Contenido para Sabores del Sol
+T Sabores del Sol: videos para redes
+D Reels gastronómicos para Sabores del Sol, 2025: vinos, carne a las brasas, música en vivo y noches de degustación.
+1 Video de carne asándose sobre las brasas
+2 Video de vino tinto servido en copas
+3 Video de una cena con vinos en una mesa larga
+4 Video del local, con el cartel de neón de Sabores del Sol
+5 Video de un violinista tocando en vivo
+6 Video de una botella de vino con su estuche
+7 Video de un hombre hablando a cámara en el bar
+
+#la-roche-posay | Contenido UGC
+T La Roche-Posay: videos UGC de protección solar
+D Videos UGC para La Roche-Posay, 2026: protectores solares Anthelios mostrados en uso, al aire libre, para redes sociales.
+1 Video de una mujer con anteojos de sol que muestra dos protectores solares Anthelios
+2 Video de una mano con un protector Anthelios UV Air entre los árboles
+
+#cerave | Contenido UGC
+T CeraVe: video UGC de cuidado de la piel
+D Video UGC para CeraVe, 2026: rutina de limpieza e hidratación de la piel con tres productos de la marca, para redes sociales.
+1 Video de una rutina de cuidado de la piel con tres productos CeraVe
+
+#ummo-burger | Contenido para Ummo Burger
+T Ummo Burger: videos para redes
+D Reels para la hamburguesería Ummo Burger, 2025: planes con amigas, hamburguesas y descuento para estudiantes.
+1 Video de dos mujeres que comen hamburguesas y se sacan selfies
+2 Video de dos cajas de hamburguesas con papas, vistas desde arriba
+
+#gaming-west-2026 | Diseño para Gaming West 2026
+T Gaming West 2026: diseño gráfico para redes
+D Diseño gráfico y copies para Gaming West 2026, el evento de videojuegos del Campus UNRaf en Rafaela: anuncio, cronograma, cosplay e historias.
+1 Video del anuncio, con una máquina arcade
+2 Placa de anuncio con la fecha: sábado 1 de agosto, Campus UNRaf
+3 Portada del carrusel Postales de Cosplay
+4 Placa con cuatro fotos de cosplay en marcos redondeados
+5 Placa con cuatro cosplayers en el desfile, fondo violeta
+6 Placa con cuatro fotos de personajes del concurso de cosplay
+7 Placa con cuatro disfraces de cosplay, entre ellos uno de calavera
+8 Portada del cronograma, con cuatro personas jugando a la consola
+9 Placa violeta con los horarios del evento
+10 Placa celeste del Laboratorio Creativo de Videojuegos para infancias
+11 Placa con la explicación del laboratorio de videojuegos
+12 Placa de los 661 kg de alimentos donados
+13 Placa con una persona que usa un visor de realidad virtual
+14 Placa sobre el trabajo de los voluntarios con las donaciones
+15 Infografía de los alimentos recolectados por tipo
+16 Placa sobre el destino de las donaciones
+17 Placa de agradecimiento con dos personas abrazadas
+18 Versión horizontal del cronograma, en violeta
+19 Placa horizontal Tu foto en la Gaming West, sobre fondo negro
+20 Historia de Instagram con una caja de preguntas sobre videojuegos
+21 Historia con una pantalla y un vidrio con gotas de lluvia
+22 Historia de la entrada solidaria, con dos voluntarios
+23 Historia con cuenta regresiva: Confiamos en el clima
+
+#los-40-rafaela | Diseño para Los 40 Rafaela
+T Los 40 Rafaela: diseño para redes
+D Placas de noticias y sorteos para la radio Los 40 Rafaela, 2025: música, recitales, cine y promociones para Instagram.
+1 Placa de noticia sobre Dillom y Lali en Vélez
+2 Placa sobre el nuevo tema de Luispi
+3 Placa sobre el primer show de Shakira en Argentina
+4 Placa sobre el primer día del Cosquín Rock
+5 Placa sobre Rodrigo de Paul en el concierto de Tini
+6 Placa de una entrevista con Aníbal Soffietti
+7 Placa sobre la colaboración de Miranda! y Nicki Nicole
+8 Placa de la cobertura de Cruzando el Charco en Rafaela
+9 Placa sobre la Gaming West 2025
+10 Placa de sorteo de entradas de cine
+11 Placa naranja del sorteo Multicon
+12 Placa del sorteo de entradas para el circo Rodas
+13 Placa azul del sorteo del Día del Padre, con un reloj
+14 Placa de sorteo de entradas con afiches de películas
+
+#tu-tienda-unraf | Fotografía de producto, TU Tienda UNRaf
+T TU Tienda UNRaf: fotografía de producto
+D Fotografía de producto para TU Tienda, la tienda de la Universidad Nacional de Rafaela: botellas, mates, anotadores, gorras y buzos.
+1 Botella negra con el logo de la UNRaf, de frente
+2 Botella negra acostada, con tapa transparente
+3 Botella negra abierta, con la tapa al lado
+4 Bombilla de metal grabada con el logo
+5 Mate negro con bombilla y logo de la UNRaf
+6 Detalle del grabado en la bombilla
+7 Anotador azul con espiral y logo
+8 Anotador azul con señaladores de colores
+9 Anotador abierto con señaladores de cinco colores
+10 Lapicera negra en su estuche, vista desde arriba
+11 Lapicera negra al lado de su estuche
+12 Lapicera negra apoyada sobre el estuche
+13 Termo negro con tapa de acero, de pie
+14 Termo negro acostado
+15 Termo negro abierto, con la tapa al lado
+16 Gorra amarilla con el logo bordado
+17 Gorra azul de atrás, con el logo bordado
+18 Gorra negra con el logo bordado en colores
+19 Buzo gris con el logo bordado en el pecho
+20 Detalle del bordado en un buzo negro
+21 Detalle del estampado en un buzo gris
+22 Buzo negro con el logo en el pecho
+
+#whipink | Diseño de menú
+T It’s Whipink Food: diseño de menú
+D Diseño del menú de It’s Whipink Food, 2023: carta en rosa y blanco con entradas, principales, postres y bebidas.
+1 Menú en rosa y blanco con entradas, platos principales, postres y bebidas
+
+#generacion-mj | Diseño para Generación MJ
+T Generación MJ: diseño de campaña, Marcos Juárez
+D Diseño gráfico de la campaña de Generación MJ en Marcos Juárez, 2026: placas de propuestas y portadas de reels para redes.
+1 Placa 6 propuestas para activar Marcos Juárez, con vista aérea de la laguna
+2 Placa Elegimos esta ciudad para vivir, trabajar y quedarnos
+3 Placa Activá una ciudad linda de caminar
+4 Placa Activá la prevención, con una cámara de seguridad al atardecer
+5 Placa Activá el trabajo y la producción, con vista aérea del campo
+6 Placa Activá una ciudad que te cuida
+7 Portada de reel Este domingo activamos una nueva etapa
+8 Portada de reel Activá una ciudad más segura, con dos mujeres
+9 Portada de reel sobre el equipo que trabaja detrás de la lista
+10 Portada de reel del candidato a concejal Lucas Romero, en la radio
+11 Portada de reel Vamos a activar la transformación, con Roly Santacroce
+12 Portada de reel del debate de candidatos: juventud
+13 Portada de reel Activá una nueva forma de gestionar
+14 Portada de reel de la candidata a concejal Inés Villamón
+15 Portada de reel sobre adultos mayores e infancias
+16 Portada de reel Vamos a activar la infraestructura, con Julieta Aquino
+17 Portada de reel del debate de candidatos: viviendas
+18 Portada de reel Activá una ciudad que te cuida, con dos hombres
+19 Portada de reel del candidato a concejal Juan Manuel Bocha del Bianco
+20 Portada de reel Activar MJ es hacer las cosas de una manera diferente
+21 Portada de reel Vamos a activar la cultura y vivienda, con Mariano Calamante
+22 Portada de reel del debate de candidatos: Generación MJ
+23 Portada de reel Activá el trabajo y la producción, con dos hombres
+24 Portada de reel Activá Marcos Juárez, en la radio
+25 Portada de reel Vamos a activar el transporte, con Edgar Yordan
+26 Portada de reel Activar significa tomar decisiones concretas
+27 Portada de reel del debate de candidatos: desarrollo productivo
+28 Portada de reel Una ciudad linda de transitar, con dos hombres
+
+#generacion-mj-videos | Video para Generación MJ
+T Generación MJ: videos de campaña, Marcos Juárez
+D Reels de la campaña de Generación MJ en Marcos Juárez, 2026: entrevistas, debate de candidatos, recorridas y festejo.
+1 Video del festejo, con saludo desde el escenario
+2 Video de una mujer que habla a cámara
+3 Video de un candidato que habla en la calle
+4 Video de una mujer que vota en una escuela
+5 Video de un hombre que habla a cámara contra una pared clara
+6 Video del debate de candidatos, sobre impuestos
+7 Video con Roly Santacroce, al aire libre
+8 Video de una entrevista de radio sobre salud
+9 Video de la candidata a concejal Inés Villamón
+10 Video de un hombre que firma un papel
+11 Video de una recorrida con Julieta Aquino
+12 Video de una charla entre un hombre y una mujer sobre Marcos Juárez
+13 Video de una recorrida por Monte Buey
+14 Video del debate de candidatos, con micrófono en mano
+15 Video de Juan Cruz Ledesma, candidato a concejal
+16 Video de una entrevista en la radio, con auriculares
+17 Video del debate de candidatos, primer plano en la mesa
+
+#los-angeles-blanco-boxeo | Noche de boxeo, Los Ángeles Blanco
+T Los Ángeles Blanco: fotografía de boxeo en Rafaela
+D Fotos de una noche de boxeo amateur de Los Ángeles Blanco en Rafaela, 2026: peleas, rincones, árbitros, público y exhibición de la escuela.
+1 Ring de boxeo vacío, visto desde una esquina
+2 Público en las gradas, con dos hombres que miran a cámara
+3 Árbitro de pie en el ring, con las manos atrás
+4 Tribuna llena durante la noche de boxeo
+5 Árbitro de moño junto a las cuerdas azules
+6 Esquinero del ring pintado a mano con el nombre Los Ángeles Blanco
+7 Árbitro de camisa blanca, retrato desde abajo del ring
+8 Boxeador con casco azul en su rincón
+9 Boxeador de rojo sentado en el rincón junto a su entrenador
+10 Boxeador de rojo con el casco puesto, antes de salir a pelear
+11 Intercambio de golpes contra el esquinero
+12 Boxeador de azul busca el golpe mientras su rival se cubre
+13 Boxeador de rojo lanza un directo y el de azul esquiva
+14 Boxeador de azul en guardia frente a su rival
+15 Boxeador de azul cubriéndose con los dos guantes
+16 Los dos boxeadores trabados en el cuerpo a cuerpo
+17 Boxeador de rojo en guardia, visto entre las cuerdas
+18 Árbitro levanta el brazo del ganador
+19 Entrenadores le dan indicaciones a un boxeador de casco azul
+20 Boxeador de casco rojo mira hacia abajo, concentrado
+21 Golpe de zurda del boxeador de rojo
+22 Boxeador de azul lanza un golpe largo
+23 Boxeador de rojo se agacha en pleno cuerpo a cuerpo
+24 Dos boxeadores pelean cerca de las cuerdas
+25 Boxeador de azul se protege contra las cuerdas
+26 Árbitro sigue de cerca el intercambio de golpes
+27 Boxeador de azul escucha a su rincón
+28 Boxeador de rojo estira los brazos antes del combate
+29 Primer plano de un golpe, con el guante azul en alto
+30 Cruce de golpes entre el boxeador de rojo y el de azul
+31 Boxeador de azul con protector bucal, en guardia
+32 Boxeador de azul mide la distancia con su rival
+33 Boxeador de rojo se cubre de un golpe
+34 Boxeador de azul en guardia, con la chapa del galpón de fondo
+35 Los dos boxeadores frente a frente en el centro del ring
+36 Boxeador de rojo ataca con el pantalón de Los Ángeles Blanco
+37 Boxeador de azul levanta la guardia frente a su rival
+38 Guante rojo impacta en el casco azul
+39 Boxeador de azul conecta un golpe largo
+40 Cruce de brazos en pleno combate
+41 Boxeadores separados, midiéndose
+42 Dos boxeadores abrazados en un clinch
+43 Boxeador de azul en guardia alta frente al de rojo
+44 Boxeador de rojo ataca al cuerpo
+45 Boxeador de azul carga el golpe en la esquina
+46 Boxeador de azul golpea y el de rojo bloquea
+47 Mirada fija entre los dos boxeadores
+48 Jab del boxeador de rojo, con el árbitro de fondo
+49 Árbitro separa a los dos boxeadores
+50 Boxeador ganador posa con el árbitro y su entrenador
+51 Entrenador ajusta los guantes del boxeador de azul
+52 Boxeador de rojo espera en el rincón con su equipo
+53 Boxeadores se golpean junto al árbitro
+54 Boxeador de rojo en guardia, de perfil
+55 Boxeador de azul conecta a la cabeza
+56 Boxeadores estudiándose en el centro del ring
+57 Boxeador de rojo esquiva por abajo un golpe largo
+58 Clinch visto de atrás, con alas estampadas en la camiseta roja
+59 Boxeador de rojo agachado mientras el árbitro interviene
+60 Boxeadores y árbitro esperan el fallo
+61 Árbitro levanta los brazos de los dos boxeadores
+62 Abrazo entre los boxeadores al terminar la pelea
+63 Boxeador de casco azul en su rincón, mirando hacia abajo
+64 Boxeador de rojo sin casco, de perfil contra las cuerdas
+65 Dos boxeadores cabeza con cabeza
+66 Boxeador de rojo en guardia, visto detrás de su rival
+67 Boxeador de rojo con la bandera argentina en la espalda lanza un directo
+68 Clinch entre las cuerdas del ring
+69 Boxeador de rojo espera el ataque de su rival
+70 Golpe al rostro del boxeador de rojo
+71 Los boxeadores se abrazan en pleno asalto
+72 Primer plano de los guantes en el cruce de golpes
+73 Boxeador de azul golpea por arriba
+74 Boxeador de azul en guardia, primer plano
+75 Boxeador de azul descansa en su rincón
+76 Entrenador le coloca el protector bucal al boxeador de rojo
+77 Boxeadores entrelazados junto a las cuerdas
+78 Golpe largo del boxeador de azul
+79 Boxeador de azul arrinconado contra el esquinero
+80 Combate en el rincón, con el árbitro adelante
+81 Fallo de la pelea, con los dos boxeadores de brazos en alto
+82 Boxeador saluda al público con los brazos abiertos
+83 Boxeador de rojo sonríe en su rincón, con las vendas puestas
+84 Entrenador prepara al boxeador de rojo en el rincón
+85 Boxeador de casco azul mira hacia abajo antes de pelear
+86 Boxeadores en guardia al empezar el asalto
+87 Boxeador de rojo conecta un golpe largo y su rival se agacha
+88 Boxeador de azul ataca al cuerpo
+89 Boxeador de rojo en guardia, de perfil
+90 Boxeador de azul se asoma detrás de su rival
+91 Botas de boxeo sobre la lona, con el público detrás
+92 Boxeadores con la guardia cerrada
+93 Boxeador de rojo espera en guardia
+94 Boxeador de casco azul en guardia, primer plano
+95 Cruce de brazos y guantes negros en primer plano
+96 Boxeador de rojo conecta sobre el casco azul
+97 Boxeador de azul visto de atrás, en pleno ataque
+98 Golpe al mentón del boxeador de rojo
+99 Boxeadores frente a frente, separados por la distancia
+100 Árbitro interviene en un clinch contra el esquinero
+101 Boxeadores se golpean junto al árbitro
+102 Abrazo de los boxeadores al final del combate
+103 Árbitro y boxeadores esperan el resultado
+104 Árbitro levanta el brazo del boxeador ganador
+105 Boxeador de azul en el rincón con su entrenador
+106 Boxeador de rojo en el rincón con su entrenador
+107 Saludo de guantes antes de empezar la pelea
+108 Boxeadores en pleno intercambio, bajo la luz del ring
+109 Boxeadores trabados en el centro del ring
+110 Boxeador de azul esquiva hacia atrás
+111 Golpe largo del boxeador de rojo
+112 Boxeador de azul en guardia sobre el ring
+113 Boxeadores a corta distancia, con el público de fondo
+114 Entrenador conversa con su boxeador en el rincón
+115 Los dos boxeadores golpean al mismo tiempo
+116 Boxeador de azul avanza sobre su rival
+117 Boxeador de rojo gira después de un golpe
+118 Boxeadores en guardia, separados
+119 Boxeador de azul prepara un golpe contra las cuerdas
+120 Boxeadores abrazados junto al esquinero
+121 Vista completa del ring durante la pelea, con el jurado
+122 Final de la pelea, con los brazos en alto, desde lejos
+123 !Alumno de la escuela de boxeo en la exhibición, sobre el ring
+124 !Alumno practica golpes con su entrenador
+125 !Alumno con anteojos practica sobre el ring
+126 !Alumno golpea los focos del entrenador
+127 !Alumno en guardia frente al entrenador
+128 !Alumno de guantes rojos practica con el entrenador
+129 !Alumno en guardia con guantes rojos
+130 !Alumno se agacha durante el ejercicio con focos
+131 !Alumno lanza un golpe a los focos
+132 !Alumno con anteojos practica un golpe largo
+133 !Alumno y entrenador en pleno ejercicio de focos
+134 !Alumno de espaldas con la camiseta de Team Blanco
+135 !Alumno con guantes rojos escucha al entrenador
+136 !Alumno practica defensa con el entrenador
+137 !Alumno en guardia, de perfil
+138 !Alumno golpea los focos con guantes azules
+139 !Alumno practica un golpe al foco
+140 !Alumno en guardia frente a los focos
+141 !Alumno estira el brazo en un golpe recto
+142 !Alumna con pollera violeta practica golpes
+143 !Alumna de espaldas durante el ejercicio
+144 !Alumna y entrenador practican con focos
+145 !Alumna en guardia con guantes rojos
+146 !Alumna concentrada antes de golpear
+147 !Alumna de espaldas con una venda amarilla en los ojos
+148 !Alumna golpea los focos con los ojos vendados
+149 !Alumna en guardia con los ojos vendados
+150 !Alumna se cubre con los guantes y los ojos vendados
+151 !Alumna conecta un golpe con los ojos vendados
+152 !Alumna con venda amarilla espera la indicación
+153 !Alumna con los ojos vendados golpea el foco
+154 !Alumna con venda amarilla, en guardia
+155 !Alumno con los ojos vendados practica junto al entrenador
+
+#maira-sanchez-boxeo | Maira Sánchez, boxeo
+T Maira Sánchez: fotos de su pelea de boxeo
+D Fotos de la boxeadora Maira Sánchez en 2026: la previa en el vestuario, la pelea y el fallo. Fotografía deportiva de boxeo femenino.
+1 Boxeadora camina hacia el ring con guantes rojos
+2 Boxeadora de blanco y dorado espera en su rincón
+3 Boxeadora en guardia con guantes rojos
+4 Las dos boxeadoras se miden en el centro del ring
+5 Boxeadora de blanco se cubre frente a su rival
+6 Boxeadora en guardia, con el árbitro de fondo
+7 Cruce de golpes entre las dos boxeadoras
+8 Boxeadora de blanco lanza un golpe largo
+9 Rival de espaldas, en pleno cuerpo a cuerpo
+10 Boxeadora de blanco mira a su rival con la guardia abierta
+11 Boxeadora arrinconada se cubre con los guantes
+12 Boxeadora de perfil con los guantes en alto
+13 Boxeadora de espaldas, con trenzas
+14 Boxeadora se protege la cara con los guantes rojos, primer plano
+15 Golpe a la guardia de la boxeadora de blanco
+16 Boxeadora de trenzas mira a su rival, primer plano
+17 Boxeadora cubierta detrás de su guante rojo
+18 Clinch contra el esquinero
+19 Boxeadoras abrazadas durante el asalto
+20 Boxeadora de blanco conecta por el costado
+21 Boxeadora de blanco domina el cuerpo a cuerpo
+22 Rival lanza un golpe largo contra las cuerdas
+23 Las boxeadoras trabadas en el rincón
+24 Boxeadora de blanco espera el ataque de su rival
+25 Rival avanza con la guardia baja
+26 Boxeadora de espaldas con el nombre Sánchez en la cintura
+27 Boxeadora de blanco avanza con guantes rojos
+28 Boxeadora de blanco gira para golpear
+29 Boxeadora saluda al público con un brazo en alto
+30 Árbitro y boxeadoras esperan el fallo
+31 Árbitro levanta el brazo de la ganadora
+32 Preparación en el vestuario antes de la pelea
+33 Ayudante le ajusta la ropa en el vestuario
+34 Boxeadora de pie en el vestuario, mirando hacia abajo
+35 Boxeadora entra en calor en el vestuario
+36 Boxeadora con las manos vendadas en la cintura
+37 Boxeadora estira los brazos vendados
+38 Boxeadora hace sombra y mira a cámara
+39 Entrenador le venda las manos antes de la pelea
+
+#aniversario-de-bodas | Aniversario de bodas
+T Aniversario de bodas: fotografía de eventos
+D Fotos de una fiesta de aniversario de bodas en 2026: el baile, la música en vivo, la mesa y los abrazos con familia y amigos.
+1 Torta con el cartel Feliz Aniversario
+2 Centro de mesa con flor roja y luces
+3 Pareja baila abrazada en la pista
+4 Mujer rubia baila con un invitado
+5 !Una nena y un nene bailan juntos
+6 Mujer y hombre bailan y se ríen
+7 Mujer rubia baila con un hombre de anteojos
+8 Manos de un músico sobre el acordeón
+9 Baterista de la banda en vivo
+10 Tecladista toca y sonríe
+11 Dos mujeres bailan tomadas de la mano
+12 Pareja baila bajo las luces de la fiesta
+13 Mujer rubia conversa y baila con un invitado
+14 Pareja posa mientras baila
+15 Tres mujeres abrazadas en la pista
+16 Invitadas aplauden al ritmo de la música
+17 Mujer baila con el brazo en alto
+18 Grupo de amigas posa en la fiesta
+19 Invitado de espaldas, con luces violetas
+20 Dos mujeres bailan con la banda de fondo
+21 Mujer se ríe mientras baila
+22 Dos mujeres bailan en el centro del salón
+23 Cantante de perfil junto a la banda
+24 Cantante y banda en pleno show
+25 Músico toca el acordeón
+26 Cantante con la banda completa detrás
+27 Cantante con la mano en alto durante el tema
+28 Cantante y músicos en vivo
+29 Pareja baila entre luces verdes
+30 Pareja baila con luces azules de fondo
+31 Pareja baila abrazada, de espaldas
+32 Pareja baila tomada de las manos
+33 Mujer baila con el brazo en alto junto a su pareja
+34 Mujer de pelo largo baila y sonríe
+35 Pareja posa abrazada en la fiesta
+36 Pareja baila con poca luz
+37 Pareja mayor baila tomada de las manos
+38 Pista a oscuras con láser verde y azul
+
+#angi-protti | Retrato de Angi Protti
+T Angi Protti: retrato al aire libre
+D Retratos de Angi Protti al atardecer: luz suave, cielo rosado y pulóver verde. Fotografía de retrato al aire libre.
+1 Mujer de pelo largo sonríe con la cabeza inclinada, al atardecer
+2 Mujer de pulóver verde sonríe de frente, con cielo rosado
+
+#koino-yokan | Koino Yokan en vivo
+T Koino Yokan en vivo en Rafaela
+D Fotos del recital de Koino Yokan en el Fan Fest de los Juegos Suramericanos, Rafaela, 2026: la banda, las pantallas y el público.
+1 Público frente al escenario con el nombre de la banda en pantalla
+2 Escenario con humo y luces visto desde el público
+3 Persona en andas levanta los brazos entre el público
+4 Perfil de una espectadora iluminada en la oscuridad
+5 Músico canta y toca la guitarra frente a la pantalla roja
+6 Guitarrista en el escenario, con pantalla roja y blanca
+7 Cantante con guitarra, visto desde el público
+8 Manos que forman un corazón frente al escenario
+9 Pantalla con el nombre de la banda y el público a oscuras
+10 Músico de rojo en el escenario, con pantalla rosa y violeta
+
+#raly-barrionuevo | Raly Barrionuevo en vivo
+T Raly Barrionuevo en vivo en Rafaela
+D Fotos del recital de Raly Barrionuevo en el ciclo de música popular Otras Voces, Rafaela, 2025: guitarra, luces cálidas y público emocionado.
+1 Músico a contraluz visto desde el público
+2 Músico con guitarra criolla y un haz de luz dorada
+3 Cantante con guitarra bajo luz amarilla
+4 Silla iluminada en el escenario a oscuras
+5 Público baila frente al escenario, en blanco y negro
+6 !Nena mira el show emocionada entre el público
+7 !Nena y mujer sonríen en primera fila
+8 Músico toca la guitarra con los ojos cerrados, luz azul
+9 Músico con guitarra entre rayos de luz azul
+10 Público iluminado de azul mira el escenario
+11 Músico de pie con guitarra y luces violetas
+
+#fabiana-cantilo-harlem-festival | Fabiana Cantilo en vivo, Harlem Festival
+T Fabiana Cantilo en el Harlem Festival, Santa Fe
+D Fotos y video de Fabiana Cantilo en vivo en el Harlem Festival de Santa Fe, 2025: retratos en escena, pantallas de color y público.
+1 Cantante pelirroja con el micrófono, primer plano
+2 Cantante estira el brazo hacia arriba y el público la filma
+3 Cantante de perfil junto al pie del micrófono
+4 Cantante a lo lejos, con un brazo del público en primer plano
+5 Cantante señala al público, en blanco y negro
+6 Cantante con red negra y fondo rojo
+7 Cantante detrás del equipo de escenario, con los brazos abiertos
+8 Video del show, con la cantante sobre fondo celeste
+
+#pity-fernandez | Pity Fernández en vivo
+T Pity Fernández en vivo en Rafaela
+D Fotos del show de Pity Fernández en Sala 9 Multiespacio, Rafaela, 2025: guitarra, sombrero y luces azules.
+1 Músico se acomoda el sombrero frente al micrófono
+2 Silueta del músico con sombrero y guitarra, en blanco y negro
+3 Músico con sombrero y luz celeste de fondo
+4 Músico toca la guitarra acústica, con sombrero marrón
+5 Músico de perfil con guitarra y luz azul
+6 Músico canta visto entre las manos del público
+7 Músico de sombrero toca la guitarra bajo luz azul
+
+#blair-harlem-festival | Blair en vivo, Harlem Festival
+T Blair en el Harlem Festival, Santa Fe
+D Fotos y video de Blair en vivo en el Harlem Festival de Santa Fe, 2025: vestido blanco, guitarra eléctrica y luz de tarde.
+1 Cantante de vestido blanco abre los brazos
+2 Cantante agachada con el micrófono en la mano
+3 Cantante de perfil, con vestido blanco y humo
+4 Cantante con la mano en la frente junto al micrófono
+5 Cantante toca la guitarra eléctrica y sonríe
+6 Cantante con guitarra eléctrica, junto al baterista
+7 Cantante de vestido blanco camina por el escenario
+8 Video del show, con la cantante en guitarra
+
+#axel-25-tour | Axel en vivo, 25 Tour
+T Axel, 25 Tour en Rafaela
+D Fotos del 25 Tour de Axel en el Cine Belgrano de Rafaela, 2025: el show completo, la banda, las luces y el público.
+1 Cantante levanta la pierna a contraluz, con luz azul
+2 Cantante con guitarra y el puño en alto, en blanco y negro
+3 Silueta del cantante con los brazos abiertos
+4 Vista general del escenario con lluvia de luces
+5 Cantante sentado con guitarra acústica bajo un haz de luz
+6 Cantante entre el público, rodeado de celulares
+7 Cantante con guitarra eléctrica y luces cálidas
+8 Público en las plateas, con un cartel de lentejuelas
+9 Cantante canta mirando hacia arriba, con luz violeta
+10 Cantante con el micrófono en alto y un músico detrás
+11 Cantante de espaldas con el brazo en alto
+12 Cantante abre los brazos frente al micrófono
+13 Cantante baila en el escenario con luces violetas
+14 Cantante y músicos juntos en el escenario
+15 Cantante saluda inclinado hacia el público
+16 Cantante señala hacia arriba, en blanco y negro
+17 Cantante con el puño en alto entre rayos de luz
+18 Cantante de pie con luces cruzadas detrás
+19 Cantante en el escenario, plano general en blanco y negro
+20 Cantante con la mano en el pecho
+21 Espectadora emocionada mira el show
+22 Cantante agachado canta con el micrófono en la mano
+23 Cantante y guitarrista en un círculo de luz
+24 Bajista de anteojos y otro músico en el escenario
+25 Cantante sentado canta bajo un haz de luz
+26 Pantallas con el rostro del cantante en blanco y negro
+27 Cantante inclinado con luz azul de fondo
+28 Cantante señala hacia arriba desde el borde del escenario
+29 Escenario visto de costado, con el cantante de brazos abiertos
+30 Cantante sentado al borde del escenario
+31 Cantante levanta la pierna y sonríe
+32 Cantante festeja con los brazos en alto
+33 Público filma con las linternas prendidas, en blanco y negro
+34 Cantante baja a cantar entre el público
+35 Cantante de espaldas entre el público, bajo un haz de luz
+36 Músico a lo lejos en el escenario oscuro
+
+#chita-harlem-festival | Chita en vivo, Harlem Festival
+T Chita en el Harlem Festival, Santa Fe
+D Fotos y video de Chita en vivo en el Harlem Festival de Santa Fe, 2025: luces cálidas, pantallas y retratos en el escenario.
+1 Cantante rubia de perfil, con su nombre en la pantalla
+2 Cantante de pie mira al público, con luz naranja
+3 Cantante canta con luces cálidas detrás
+4 Cantante a contraluz con el micrófono
+5 Cantante de perfil con luz roja
+6 Silueta en el escenario entre humo y luz roja
+7 Cantante se recoge el pelo, primer plano
+8 Cantante canta junto a la batería
+9 Video del show, con la cantante a contraluz
+
+#tuli-acosta-harlem-festival | Tuli Acosta en vivo, Harlem Festival
+T Tuli Acosta en el Harlem Festival, Santa Fe
+D Fotos y video de Tuli Acosta en vivo en el Harlem Festival de Santa Fe, 2025: energía, baile y público de cerca.
+1 Cantante en el escenario mientras el público la filma
+2 Cantante pelirroja de perfil, con el pelo en movimiento
+3 Cantante canta señalando hacia adelante
+4 Cantante con el micrófono, de día
+5 Cantante levanta los brazos frente al público
+6 Cantante mira hacia arriba con los brazos abiertos
+7 Video del show, con la cantante inclinada
+
+#dante-spinetta-harlem-festival | Dante Spinetta en vivo, Harlem Festival
+T Dante Spinetta en el Harlem Festival, Santa Fe
+D Fotos y video de Dante Spinetta en vivo en el Harlem Festival de Santa Fe, 2025: guitarra eléctrica, humo y luces azules.
+1 Guitarrista con sombrero negro toca agachado
+2 Músico aplaude con los brazos en alto, con luz azul
+3 Cantante con sombrero y guitarra, entre luces azules
+4 Cantante con guitarra y brazo extendido, en blanco y negro
+5 Cantante con anteojos claros y guitarra verde
+6 Músico levanta el brazo con la guitarra colgada
+7 Plano general del músico con guitarra bajo luz violeta
+8 Músico canta y gesticula con la mano en alto
+9 Video del show, con el músico detrás del pie del micrófono
+
+#tussiwarriors-harlem-festival | Tussiwarriors en vivo, Harlem Festival
+T Tussiwarriors en el Harlem Festival, Santa Fe
+D Fotos y video de Tussiwarriors en vivo en el Harlem Festival de Santa Fe, 2025: pasamontañas, pantallas de neón y público.
+1 Integrantes en escena con carteles de neón violeta
+2 Integrante con pasamontañas blanco y rojo canta
+3 Integrante canta con pantalla azul de fondo
+4 Integrantes cantan al borde del escenario, de día
+5 Público frente al escenario con letras de neón celeste
+6 Vista general del público y el escenario al atardecer
+7 Cantante con anteojos y micrófono, en blanco y negro
+8 Integrante encapuchado visto entre el público
+9 Integrante con gorra y pasamontañas mira hacia abajo
+10 Video del show, filmado desde el público
+
+#olivia-wald-harlem-festival | Olivia Wald en vivo, Harlem Festival
+T Olivia Wald en el Harlem Festival, Santa Fe
+D Fotos y video de Olivia Wald en vivo en el Harlem Festival de Santa Fe, 2025: look de cuero negro, baile y luz de tarde.
+1 Cantante de cuero negro sonríe con el micrófono
+2 Cantante de pie en el escenario con luces violetas
+3 Cantante se acomoda el pelo mientras canta
+4 Cantante de perfil con el micrófono, de cuerpo entero
+5 Cantante y un artista invitado abrazados en el escenario
+6 Cantante canta junto a un artista invitado
+7 Cantante canta con los ojos cerrados, primer plano
+8 Video del show, con la cantante de brazos abiertos
+
+#sutottos-fdtr | Sutottos en escena, Festival de Teatro
+T Sutottos en el Festival de Teatro de Rafaela
+D Fotos de Sutottos en el Festival de Teatro 2025 de Rafaela: humor, guitarra y dos personajes de pelucas y pantalones de colores.
+1 Dos actores en escena, uno con guitarra, en blanco y negro
+2 Dos actores espalda con espalda, vestidos de naranja y turquesa
+3 Actor le habla a otro que se asoma detrás de un panel
+4 Dos actores leen un papel desplegado
+5 Actor toca la guitarra sobre una tarima mientras el otro mira
+6 Dos actores cantan con guitarra
+7 Actor tira papel picado sobre su compañero
+
+#debora | Débora en vivo
+T Débora en vivo en Club SEOM, Rafaela
+D Fotos de Débora cantando en vivo en Club SEOM, Rafaela, 2025: sombrero mexicano, pañuelo rojo y luces azules.
+1 Cantante con pañuelo rojo, vista desde el público
+2 Público filma el show con el celular
+3 Cantante de perfil con sombrero mexicano
+4 Cantante con el sombrero en la espalda, canta con los ojos cerrados
+5 Cantante de pañuelo rojo frente al público
+6 Cantante con la mano en alto, en blanco y negro
+7 Plano general de la cantante entre las cabezas del público
+8 Cantante gesticula mientras canta, luz violeta
+9 Retrato de la cantante con sombrero, en blanco y negro
+10 Cantante de perfil con sombrero y fondo azul
+
+#seres | SereS en vivo, UNReFest
+T SereS en vivo en el UNReFest, Rafaela
+D Fotos de la banda SereS en el UNReFest de Rafaela, 2024: guitarras, batería, voces y luces de color.
+1 Manos sobre una guitarra acústica pintada con flores
+2 Baterista de perfil, en blanco y negro
+3 Guitarrista de camisa blanca en el escenario
+4 Cantante de pelo largo toca la guitarra acústica
+5 Cantante de chaleco rojo con la mano en la cabeza
+6 Cantante pelirroja con luz roja
+7 Guitarrista inclinado sobre su instrumento, luz violeta
+8 Baterista con luz azul
+9 Bajista en penumbra
+10 Guitarrista de camisa blanca, en blanco y negro
+11 Baterista en pleno show, con luces en fila
+12 Músico de chaleco mira su guitarra acústica
+13 Guitarrista y cantante pelirroja en el escenario
+14 Cantante y guitarrista de perfil, en blanco y negro
+15 Bajista concentrado con luz azul
+16 Cantante con guitarra acústica y luces rojas
+17 Baterista con luz verde
+18 Cantante de pelo largo toca con luces azules
+19 Tres integrantes de la banda con luz verde
+20 Bajista de camisa negra en el escenario
+21 Cantante pelirroja canta con el micrófono
+22 Guitarrista a oscuras, iluminado de costado
+23 Dos cantantes en blanco y negro
+24 Guitarrista de camisa blanca con luces azules
+
+#cacho-deicas | Cacho Deicas en vivo
+T Cacho Deicas en vivo en Rafaela
+D Fotos de Cacho Deicas en el Fan Fest de los Juegos Suramericanos, Rafaela, 2026: cumbia santafesina, pantallas de color y primeros planos.
+1 Cantante de traje frente a la pantalla con su nombre
+2 Cantante de traje sonríe con el micrófono
+3 Cantante canta con el percusionista detrás
+4 Cantante y percusionista con pantalla roja
+5 Cantante sostiene un pañuelo, con pantalla azul
+6 Cantante de traje con pañuelo en la mano
+7 Cantante de cuerpo entero con fondo de colores
+8 Cantante y banda con pantalla naranja
+9 Cantante señala al público
+10 Cantante canta con los ojos cerrados
+11 Primer plano del cantante con el micrófono
+12 Cantante visto entre las manos del público
+13 Cantante canta con fondo rosado
+14 Cantante y percusionista, plano general
+15 Cantante en silencio con el micrófono, primer plano
+16 Retrato del cantante frente al micrófono
+
+#papas-separados | Papás separados en vivo, UNReFest
+T Papás separados en el UNReFest, Rafaela
+D Fotos de la banda Papás separados en el UNReFest de Rafaela, 2024: rock al atardecer, con cielo naranja detrás del escenario.
+1 La banda completa en el escenario al anochecer
+2 Bajista y cantante con cielo rosado
+3 Cantante de camisa roja y negra junto al guitarrista
+4 Bajista canta con el pelo al viento
+5 Cantante con anteojos de sol, primer plano
+6 Baterista al atardecer
+7 Cantante con anteojos de sol entre las luces
+8 La banda toca con el atardecer de fondo
+9 Banda en el escenario con cielo naranja
+10 Bajista y cantante de cuerpo entero
+11 Guitarrista le acerca el micrófono al cantante
+12 Bajista con jeans rotos al atardecer
+13 Baterista detrás de los platillos
+14 Cantante con luces verdes detrás
+15 Guitarrista con guitarra roja, con el logo de la UNRaf detrás
+16 Cantante con la cabeza inclinada sobre el micrófono
+17 Bajista en el escenario con luces azules
+18 Cantante mira hacia abajo entre luces azules
+19 Cantante canta mirando hacia arriba
+20 Bajista mira hacia un costado, con cielo rosado
+21 Bajista de perfil junto al micrófono
+22 Cantante y bajista en primer plano
+23 Cantante grita al micrófono junto al bajista
+24 Guitarrista visto desde el costado del escenario
+
+#crisantemos | Crisantemos en vivo
+T Crisantemos en vivo en Rafaela
+D Fotos de Crisantemos tocando en una calle de Rafaela, 2024: música al aire libre, vecinos y luz de invierno.
+1 Público alrededor de la banda en la calle
+2 Guitarrista, baterista y bajista tocan en la esquina
+3 Cantantes frente al micrófono, vistos de costado
+4 Mujer filma el show con el celular
+5 Bajista y sonidista junto a la consola
+6 Cantante de pelo largo canta al micrófono
+7 Guitarrista de buzo blanco
+8 Baterista toca en la calle
+9 Guitarrista con sombrero de cuerpo entero
+10 Cantante con anteojos de sol y melódica
+11 Cantante abre los brazos con la melódica en la mano
+12 Guitarrista con sombrero toca la acústica
+13 Cantante con pañuelo y melódica celeste
+14 Cantante mira hacia arriba, con cielo celeste
+15 Cantante de negro con el micrófono, entre árboles
+16 Baterista de buzo con capucha
+17 La banda completa en la calle
+
+#zoe-gotusso-harlem-festival | Zoe Gotusso en vivo, Harlem Festival
+T Zoe Gotusso en el Harlem Festival, Santa Fe
+D Fotos y video de Zoe Gotusso en vivo en el Harlem Festival de Santa Fe, 2025: remera roja, guitarra eléctrica y humo.
+1 Cantante de remera roja toca la guitarra eléctrica
+2 Cantante de perfil con luz amarilla y humo
+3 Cantante con guitarra, en blanco y negro
+4 Cantante de perfil con el micrófono, de cuerpo entero
+5 Silueta de la cantante entre el humo, en blanco y negro
+6 Cantante entre humo dorado
+7 Cantante señala con la mano, luz amarilla
+8 Video del show, con la cantante en guitarra
+
+#banda-municipal-de-rafaela | Banda Municipal de Rafaela en concierto
+T Banda Municipal de Rafaela en la Catedral San Rafael
+D Fotos del concierto de la Banda Municipal de Rafaela en la Catedral San Rafael, 2024: vientos, director y arquitectura de la iglesia.
+1 Músicos de espaldas frente a sus atriles
+2 Sección de vientos con partituras
+3 Director dirige con los brazos en alto
+4 Director de espaldas frente al altar iluminado
+5 Flautista y saxofonista detrás del atril
+6 Nave de la catedral con el público y la banda al fondo
+7 Flautista con anteojos en pleno concierto
+8 Flauta, clarinete y trombón en la banda
+9 Clarinetista concentrado en la partitura
+10 Flautista y saxofonistas tocan juntos
+11 Perfil de una intérprete de pelo rizado
+12 Flautista solista de pie
+13 Músicos sonríen entre tema y tema
+14 Flautista sonríe junto a sus compañeros
+15 Trompetistas junto a las flores del altar
+16 Flautistas leen la partitura
+17 Flautista joven y saxofonista
+18 Director visto a través de un celular
+19 Espectador filma al director
+20 Contrabajista en pleno concierto
+21 Trombones y trompetas en fila
+22 Músico de anteojos azules espera su entrada
+23 Sección de flautas, vista de costado
+24 Músicos detrás de una partitura
+25 Trompetistas y contrabajista
+26 Dos trompetistas tocan juntos
+27 Músico toca el corno francés
+28 Trompetista de perfil entre los trombones
+29 Trompetista entre el público y los atriles
+30 Trombonista de rulos mira la partitura
+31 Músico toca el bombardino junto a la tuba
+32 Trombonista sonríe a cámara
+
+#cucarachas-en-el-bidet | Cucarachas en el bidet en vivo, UNReFest
+T Cucarachas en el bidet en el UNReFest, Rafaela
+D Fotos de la banda Cucarachas en el bidet en el UNReFest de Rafaela, 2024: guitarras, teclado y batería de noche.
+1 Banda en el escenario con tres guitarras
+2 Vista general de la banda de noche
+3 Bajista con una flor verde en el clavijero
+4 Tecladista entre los guitarristas
+5 Guitarrista de camisa verde
+6 Tecladista canta, visto entre las guitarras
+7 Baterista de perfil con luces en fila
+8 Guitarrista de negro con guitarra blanca
+
+#pena-en-planta | Dúo Lamy Sánchez en vivo, peña en Planta
+T Dúo Lamy Sánchez en la peña de Planta, Rafaela
+D Fotos del Dúo Lamy Sánchez en una peña en Planta Experiencias Visuales, Rafaela, 2026: flauta, guitarra, percusión y baile.
+1 Flautista de vestido claro toca frente al micrófono
+2 Guitarrista de pelo largo toca la criolla
+3 Mano que filma el show con el celular
+4 Baterista y flautista vistos desde atrás
+5 Baterista y flautista de espaldas, con el público al fondo
+6 Músicos vistos desde atrás del escenario
+7 Batería en primer plano y flautista de espaldas
+8 Baterista golpea el platillo mientras suena la flauta
+9 Escenario visto desde atrás, con guirnaldas de colores
+10 Músicos y público bajo las guirnaldas
+11 Guitarrista canta en penumbra
+12 Cantante con la flauta en la mano
+13 Guitarrista sentado, en blanco y negro
+14 Cantante de perfil frente al micrófono
+15 Guitarrista de anteojos canta detrás del atril
+16 Pareja baila y se ríe
+17 Pareja baila folclore en la peña
+18 Flautista vista a través de la puerta
+19 El trío toca junto a la ventana
+20 Cantante, percusionista y guitarrista en vivo
+21 Cantante con los ojos cerrados y la flauta en la mano
+22 Guitarrista canta y mira al público
+23 Percusionista visto desde la puerta
+24 Flautista de costado con el público de fondo
+25 Guitarrista sentado canta con luz cálida
+26 Cantante con la flauta, en penumbra
+27 Percusionista atento junto al atril
+28 El trío en vivo, visto desde el público
+29 Flautista toca de cuerpo entero
+30 Celular en un trípode graba el show
+31 Cantante sonríe durante el show
+32 Cantante de vestido claro junto a los músicos
+33 Vista general del salón con el público sentado
+34 Salón de la peña con guirnaldas y luces
+35 Cantante abre los brazos al cantar
+36 El trío en escena, plano general
+37 Flautista toca junto al percusionista y al guitarrista
+38 Guitarrista canta con el atril adelante
+39 Cantante aplaude con la flauta en la mano
+40 Percusionista de camisa negra
+41 Guitarrista y percusionista en vivo
+42 Mujeres del público aplauden
+43 Flautista toca bajo una lámpara de vidrio
+44 Público sentado aplaude durante la peña
+45 El trío toca bajo guirnaldas de tela
+46 Público filma al trío en vivo
+47 El trío en vivo y un espectador sentado al costado
+48 Flauta, percusión y guitarra bajo las guirnaldas
+49 El trío visto desde el fondo del salón
+50 Plano general del trío y los parlantes
+51 Público en ronda mira a un bailarín
+52 Flautista de espaldas mientras el público baila
+53 Público baila folclore con los brazos en alto
+54 Parejas bailan frente a los músicos
+55 Público de pie en la pista, con la banda al fondo
+56 Baile con los brazos en alto en la peña
+57 Bailarines de folclore en la pista
+58 Mujeres del público miran el show, de espaldas
+59 Flautista vista entre los brazos de los bailarines
+60 Guitarrista visto entre el público
+61 Bailarines frente al trío
+62 Público baila junto al escenario
+63 Vista general del baile en la peña
+64 El trío posa al final del show
+65 Los tres músicos sonríen junto a los instrumentos
+
+#frecuencias-en-ensayo | Frecuencias, ensayo
+T Frecuencias en ensayo, Rafaela
+D Fotos del ensayo de Frecuencias en el Centro Metropolitano La Estación, Rafaela, 2024: el detrás de escena de músicos, cantantes y sonido.
+1 Dos músicos cargan un teclado rojo sobre los hombros
+2 Joven bromea detrás de un atril
+3 Mano que ordena papeles sobre una mesa
+4 Violinista ensaya con la partitura sobre una caja
+5 Mujer se maquilla frente a un espejo
+6 Violinista ensaya entre cajas y equipos
+7 Mano que pega un código QR en una silla
+8 Pianista en un teclado rojo
+9 Guitarrista mira hacia un costado
+10 Guitarrista sentado ensaya con la criolla
+11 Bandoneonista sonríe en el escenario
+12 Trío de teclado, bandoneón y guitarra ensaya
+13 Sillas vacías con códigos QR en el respaldo
+14 Joven toma mate y sonríe
+15 Tres hombres revisan la consola de sonido
+16 Perillas de la consola de sonido
+17 Vista del escenario durante el ensayo, con las sillas vacías
+18 Violinista de pelo violeta toca de perfil
+19 Cantante de camisa clara lee el atril
+20 Cantante frente al micrófono, desde abajo
+21 Guitarrista de pelo largo ensaya
+22 Cantante canoso canta al micrófono
+23 Pianista entre dos cantantes
+24 Dos cantantes en pleno ensayo
+25 Dos cantantes comparten el micrófono
+26 Cantante de anteojos lee la letra
+27 Grupo vocal ensaya en el escenario
+28 Jóvenes saludan desde la consola
+29 Manos sobre la consola de sonido
+30 Dos jóvenes manejan la consola
+31 Escenario visto desde la cabina de sonido
+32 Cantante de camisa azul canta con el micrófono en la mano
+33 Bandoneonista detrás del atril
+34 Violinista toca con los ojos bajos
+35 Joven habla por micrófono desde la consola
+36 Violinista mira hacia un costado
+37 Violinista de espaldas frente a la partitura
+38 Violinista de espaldas frente a la sala vacía
+39 Dos violinistas ensayan juntos
+40 Sala vacía con músicos en el escenario
+41 Director da indicaciones a un joven con papeles
+42 Pianista mira el escenario
+43 Cantante de blusa violeta actúa mientras canta
+44 Pianista toca el teclado, de costado
+45 Cantante gesticula en el ensayo
+46 Saxofonista y trompetista con luz azul
+47 Sala lista antes del concierto, con luz rosa
+48 Trompetista ensaya con luz azul
+
+#fiesta-de-la-familia | Fiesta de la Familia, Escuela Remo Pignoni
+T Fiesta de la Familia, Escuela Remo Pignoni, Rafaela
+D Fotos de la Fiesta de la Familia de la Escuela de Música Remo Pignoni, Rafaela, 2025: bandas en vivo, baile y encuentro al aire libre.
+1 Público en las mesas durante la noche
+2 Cartel de bienvenida de la fiesta con globos
+3 Gente baila en la calle
+4 Mujer atiende la mesa de entradas
+5 Mujer y hombre conversan en la fiesta
+6 Hombre sonríe junto a la parrilla
+7 Flautista y violinista en el escenario
+8 Trío de teclado, flauta y violín en vivo
+9 Tecladista de camisa naranja
+10 Cantante con guitarra junto al tecladista
+11 Mesas llenas de público de noche
+12 Tecladista inclinado sobre su instrumento
+13 Guitarrista canta sentado
+14 Violinista de perfil con luz azul
+15 Escenario visto desde el público
+16 Presentadora con dos músicos en el escenario
+17 Dos mujeres se ríen en una mesa
+18 Sonidistas manejan la consola
+19 Trío en vivo con luces azules
+20 Dos guitarristas junto a los globos
+21 Cantante con guitarra acústica
+22 Tecladista toca de noche
+23 Trío en el escenario visto de costado
+24 Público de espaldas frente al show
+25 Guitarrista canta con guitarra eléctrica
+26 Dos cantantes en vivo
+27 Guitarrista sonríe junto a los globos
+28 Percusionista canta y toca el bombo
+29 Grupo de música popular en el escenario
+30 Tres sonidistas posan con la consola
+31 !Familias bailan en ronda
+32 !Mujer baila con un nene
+33 Baile folclórico en la calle
+34 Guitarrista canta frente a los globos
+35 Violinista en vivo con luces azules
+36 Guitarrista concentrado, primer plano
+37 Cantante, violinista y guitarrista en vivo
+38 Siluetas de gente que baila frente al escenario
+39 Cantante y guitarrista sonríen
+40 Banda completa en el escenario
+41 Cantante sonríe y aplaude
+42 Tecladista de pelo largo
+43 Guitarrista con gorra y bajista
+44 Manos sobre el teclado
+45 Cantante de perfil con el guitarrista detrás
+
+#frecuencias-en-concierto | Frecuencias en concierto
+T Frecuencias en concierto, Rafaela
+D Fotos del concierto de Frecuencias en el Centro Metropolitano La Estación, Rafaela, 2024: voces, violines, piano, bandoneón y público.
+1 Tarjeta con el código QR del programa
+2 Tres músicos posan detrás de la consola
+3 Mano sobre la consola con luz violeta
+4 Cantante actúa frente a una bola de cristal
+5 Músicos acomodan una mesa en el escenario
+6 Cantante de vestido negro en escena
+7 Guitarrista y violinista en el escenario
+8 Percusionista y grupo vocal en vivo
+9 Pianista y bandoneonista tocan juntos
+10 Público aplaude durante el concierto
+11 Espectador filma con el celular
+12 Mujeres aplauden en sus butacas
+13 Cantante lee la letra en escena
+14 Coro de tres mujeres con el pianista detrás
+15 Percusionista de perfil
+16 Cantante de camisa con el brazo extendido
+17 Vista general de la sala durante el concierto
+18 Cantante junto al teclado rojo
+19 Cantante canoso canta con la letra en la mano
+20 Cantante de anteojos frente al micrófono
+21 Dos cantantes y el pianista en vivo
+22 Jóvenes saludan desde la cabina de sonido
+23 Bandoneonista y violinista, vistos desde el piano
+24 Público abrazado mira el escenario
+25 Cantante y guitarrista se ríen
+26 Cantante y guitarrista en vivo
+27 Dúo de voz y guitarra en escena
+28 Hombre habla por micrófono con fondo violeta
+29 Escenario preparado con la sala vacía
+30 Joven maneja la consola con luz violeta
+31 Violinista solista en el escenario
+32 Dúo de violines visto desde el público
+33 Violinista detrás del atril
+34 Violinista de perfil con luz violeta
+35 Dúo de violines en el escenario
+36 Saxofonista y trompetista con luz verde
+37 Cantante con bola de cristal junto al pianista
+38 Escena teatral con piano y bola de cristal
+39 Pianista y cantante en plena actuación
+40 Guitarrista acomoda el micrófono
+41 Detalle del vestido negro y una flor roja en la muñeca
+42 Cantante de rulos mira hacia un costado
+43 Cantante aplaude de espaldas
+44 Cantante de vestido negro sonríe junto al pianista
+45 Cantante hace palmas en alto
+46 Guitarrista solista en el escenario
+47 Dos hombres en la cabina de sonido
+48 Jóvenes del público sonríen a cámara
+
+#artistica | Artística Talleres, muestra anual
+T Artística Talleres: muestra anual en Rafaela
+D Fotos de la muestra anual de Artística Talleres, Rafaela, 2024: alumnos y docentes en vivo en la vereda, con vecinos y familias.
+1 Cupcakes violetas y verdes en bolsitas
+2 !Nena y docentes, vistos entre las rejas
+3 Cartel de Artística Talleres de Arte
+4 Equipo de docentes posa en la vereda
+5 Público sentado en la calle durante la muestra
+6 Manos tocan el teclado
+7 Acordeonista y guitarrista en la vereda
+8 Alumna toca la guitarra eléctrica
+9 Cantante de remera amarilla
+10 !Alumno en la batería
+11 Acordeonista toca en la muestra
+12 !Nene toca la batería
+13 Cantante frente a la puerta de Artística
+14 Guitarrista saluda al público
+15 Dúo de acordeón y guitarra, visto desde el público
+16 Presentadora habla frente al público
+17 !Nene de remera amarilla sentado junto a la batería
+18 Cantante de perfil con el micrófono
+19 Violinista habla junto a la presentadora
+20 Tecladista con gorra sonríe
+21 Violinista toca en la vereda
+22 Presentadora sonríe con el micrófono
+23 !Nene y mujer se asoman a la puerta
+24 Presentadora lee desde el celular
+
+#clases-de-canto | Muestra de clases de canto
+T Clases de canto: muestra en Club SEOM, Rafaela
+D Retratos en blanco y negro de la muestra de clases de canto en Club SEOM, Rafaela, 2025: alumnos en escena, con el micrófono en la mano.
+1 Cantante con anteojos frente al atril
+2 Cantante de campera de cuero con la mano en el pecho
+3 Cantante con sombrero mexicano
+4 Cantante mayor de anteojos y chaleco
+5 Mujer del público de perfil
+6 Cantante de blusa estampada
+7 Cantante con el micrófono y la mano en alto
+8 Cantante de camisa de jean lee la letra
+9 Cantante con vincha en el pelo
+
+#sueno-celeste-femenino-1 | Fútbol femenino, Sueño Celeste
+X
+T Sueño Celeste Femenino, día 1: fútbol en Rafaela
+D Fotos del primer día del torneo de fútbol femenino Sueño Celeste, Rafaela, 2025: partidos, arqueras y festejos al sol.
+1 Terna arbitral en el centro de la cancha
+2 Jugadora de rojo despeja la pelota
+3 Jugadora de blanco conduce la pelota
+4 Disputa aérea frente al arco
+5 Jugadoras caídas después de un choque
+6 Arquera saca desde el área
+7 Jugadora de blanco corre con la pelota
+8 Dos compañeras se pasan la pelota
+9 Jugadora de rojo protege la pelota junto a la línea
+10 Dos jugadoras traban en el piso
+11 Vista general del partido
+12 Jugadoras corren detrás de la pelota
+13 Compañeras del mismo equipo van a la pelota
+14 Jueza de línea al costado de la cancha
+15 Jugadoras forcejean por la pelota
+16 Jugadora de camiseta rayada camina por la cancha
+17 Jugadora patea un tiro de esquina
+18 Jugadora de negro pega de lleno a la pelota
+19 Jugadora escapa con la pelota hacia el arco
+20 Jugada en mitad de cancha
+21 Jugadora pasa la pelota frente a su rival
+22 Equipo entra en calor en fila
+23 Jugadoras esperan un lateral
+24 Jugadora conduce con el equipo detrás
+25 Jugadora de blanco y verde remata
+26 Dos compañeras chocan las manos
+27 Jugadora encara entre tres rivales
+28 Arquera de espaldas mira el partido
+29 Arquera de brazos cruzados frente al público
+30 Arquera de espaldas al atardecer
+31 Jugadoras corren con el árbitro detrás
+32 Jugadora de azul y amarillo, primer plano
+33 Dos jugadoras luchan cuerpo a cuerpo
+34 Jugadora patea junto a una rival caída
+35 Tiro de esquina visto desde atrás de una jugadora
+36 Pelota dividida dentro del área
+37 Arquera salta entre jugadoras frente al arco
+38 Arquera junto al palo mira la jugada
+39 Arquera sola en el arco
+
+#liga-universitaria-4 | Vóley femenino, Liga Universitaria de Rafaela
+T Liga Universitaria de Rafaela: vóley femenino
+D Fotos de vóley femenino de la Liga Universitaria en el Club Independiente, Rafaela, 2024: bloqueos, saques y festejos de equipo.
+1 Bloqueo doble en la red frente a un remate
+2 Equipo de azul espera la recepción
+3 Equipo de blanco en plena jugada
+4 Jugadoras de negro festejan abrazadas
+5 Jugadora defiende arrodillada
+6 Jugadora salta para sacar
+7 Jugadoras miran la pelota sobre la red
+8 Remate frente al bloqueo rival
+9 Jugadora número 10 salta a rematar
+10 Equipo posa para una foto contra la pared
+11 Jugadoras de blanco aplauden en la cancha
+12 Recepción de abajo con la jueza detrás
+13 Jugadora de negro defiende en el piso
+14 Dos jugadoras esperan la pelota en la red
+15 Bloqueo y remate en la red
+16 Vista general del partido y la tribuna
+17 Jugadora ataca en el aire, vista desde el otro lado de la red
+18 Jugadora de verde se tira a defender
+
+#maira-sanchez | Maira Sánchez, retrato de boxeo
+T Maira Sánchez: retratos de una boxeadora
+D Sesión de retratos de la boxeadora Maira Sánchez en el gimnasio Los Ángeles Blanco, Rafaela, 2026: guantes, bolsa y miradas.
+1 Guante de boxeo blanco sobre fondo negro
+2 Retrato de la boxeadora en blanco y negro
+3 Guantes apoyados sobre las piernas, en blanco y negro
+4 Boxeadora en guardia, de perfil, contra pared blanca
+5 Boxeadora con los puños cerrados mira a cámara
+6 Primer plano de la mirada detrás del guante
+7 Boxeadora en guardia junto a la bolsa
+8 Boxeadora golpea la bolsa en el gimnasio
+9 Boxeadora sentada con los guantes en alto
+10 Boxeadora sentada frente a la bandera de Team Blanco
+11 Boxeadora en guardia frente a una pared azul
+12 Boxeadora con el guante adelante, primer plano
+13 Boxeadora golpea la bolsa, de perfil
+14 Boxeadora entrena con la bolsa junto al ring
+15 Retrato de frente con los guantes blancos en alto
+16 Boxeadora con guantes a los costados de la cara
+17 Boxeadora de brazos cruzados
+
+#liga-universitaria | Fútbol, Liga Universitaria de Rafaela
+T Liga Universitaria de Rafaela: fútbol, tarde de sol
+D Fotos de fútbol de la Liga Universitaria en el Predio La Redó, Rafaela, 2024: una fecha de sol con remates, atajadas y jugadas divididas.
+1 Remate al arco visto desde atrás del equipo de verde
+2 Jugador de negro pega en el aire
+3 Arquero de rojo controla la pelota en el área
+4 Dos jugadores saltan a disputar la pelota
+5 Jugadores se agrupan en un tiro de esquina
+6 Jugador de verde corre en ataque
+7 Jugadores de verde y negro corren detrás de la pelota
+8 Jugador de verde pasa la pelota ante su rival
+9 Jugador de celeste domina la pelota
+10 Jugador levanta la pierna para alcanzar la pelota
+11 Dos jugadores corren a la par por la pelota
+12 Jugador de celeste patea de volea
+13 Pelota dividida en el aire
+14 Jugadores se empujan dentro del área
+15 Jugador encara hacia el arco rival
+16 Jugada en mitad de cancha
+17 Jugador recibe la pelota de cabeza
+18 Jugador patea junto al banco de suplentes
+19 Arquero se tira y no llega a la pelota
+20 Jugador salta a cabecear
+21 Arquero ataja en el piso
+
+#liga-universitaria-1 | Fútbol, Liga Universitaria de Rafaela
+T Liga Universitaria de Rafaela: fútbol entre la niebla
+D Fotos de fútbol de la Liga Universitaria en el Predio La Redó, Rafaela, 2024: una mañana de niebla, arqueros y pelotas divididas.
+1 Jugadores de celeste y verde corren en la niebla
+2 Jugador de negro mira el partido
+3 Arquero sale a buscar la pelota
+4 Jugadores se juntan en el área con niebla
+5 Arquero atrapa la pelota sobre los jugadores
+6 Jugador cabecea entre dos rivales
+7 Tres jugadores saltan por la pelota
+8 Dos jugadores traban la pelota
+9 Jugadores de azul y blanco corren a la par
+10 Jugador de blanco patea en mitad de cancha
+11 Arquero salta con los brazos en alto
+12 Jugadores siguen la pelota a lo lejos
+13 Jugador protege la pelota de espaldas a su rival
+14 Jugador de blanco encara la marca
+15 Jugador de azul lanza un pase largo
+16 Jugador de negro prepara el remate frente al arquero
+17 Salto por la pelota en el área
+18 Arquero espera un tiro de esquina
+19 Jugadores de verde disputan la pelota junto al juez de línea
+20 Arquero arrodillado después de una atajada
+21 Arquero saca con la mano entre la niebla
+22 Arquero patea la pelota junto a los pastizales
+23 Jugadores de verde y celeste rodean la pelota
+24 Arquero choca con un jugador de blanco
+25 Jugador de verde escapa con la pelota
+26 Arquero corta un ataque con jugadores en el piso
+27 Jugadores forcejean por la pelota en la niebla
+28 Arquero saca desde el arco con niebla
+
+#nicolas-blanco | Nicolás Blanco, retrato de boxeo
+T Nicolás Blanco: retratos de un boxeador
+D Sesión de retratos del boxeador Nicolás Blanco en el gimnasio Los Ángeles Blanco, Rafaela, 2026: ring, guantes y fondo de tela.
+1 Boxeador en guardia, de perfil, con fondo blanco
+2 Boxeador lanza un golpe hacia un costado
+3 Boxeador con los brazos en alto, de cuerpo entero
+4 Boxeador de pie con guantes y botas rojas
+5 Boxeador en guardia, de cuerpo entero
+6 Boxeador sentado en el rincón del ring
+7 Boxeador descansa sobre las cuerdas
+8 Boxeador sentado en un banco dentro del ring
+9 Detalle de tatuajes y guante blanco
+10 Boxeador apoyado en las cuerdas mira a cámara
+11 Boxeador en el ring, frente a la bandera de Team Blanco
+12 Boxeador de brazos cruzados con la camiseta del equipo
+13 Boxeador muestra el puño a cámara
+14 Boxeador sentado frente a una pared azul
+15 Boxeador sentado en guardia junto a las pesas
+16 Boxeador golpea hacia la cámara, primer plano
+17 Boxeador sentado con un guante en alto
+18 Boxeador muestra los bíceps frente a la bandera del equipo
+
+#liga-universitaria-5 | Vóley masculino, Liga Universitaria de Rafaela
+T Liga Universitaria de Rafaela: vóley masculino
+D Fotos de vóley masculino de la Liga Universitaria en el Club Independiente, Rafaela, 2024: remates, bloqueos y festejos.
+1 Bloqueo doble del equipo de blanco y azul
+2 Equipo de blanco festeja un punto
+3 Remate frente a un bloqueo doble
+4 Jugador defiende desde el piso
+5 Equipos frente a frente durante el juego
+6 Jugador salta a rematar cerca de la red
+7 Jugador de blanco ataca con su equipo detrás
+8 Pelota sobre la red, con los brazos extendidos
+9 Armador levanta la pelota
+10 Partido visto detrás de la silla del árbitro
+11 Jugador de negro arma la jugada
+12 Jugador salta para sacar
+
+#liga-universitaria-8 | Fútbol, Liga Universitaria de Rafaela
+T Liga Universitaria de Rafaela: fútbol, polvo y sol
+D Fotos de fútbol de la Liga Universitaria en el Predio La Redó, Rafaela, 2024: luz cálida, polvo en el área, penales y atajadas.
+1 Jugadores en el área entre una nube de polvo
+2 Discusión entre jugadores en la cancha
+3 Jugadores separan una discusión con la pelota en la mano
+4 Jugador patea un tiro libre con el público sentado detrás
+5 Salto por la pelota frente al arquero
+6 Arquero atrapa la pelota en el aire
+7 Jugadores de verde y negro corren en ataque
+8 Dos jugadores corren detrás de la pelota
+9 Arquero visto desde atrás de la red
+10 Arquero de rojo ataja en el piso
+11 Arquero en el aire con la pelota en las manos
+12 Jugador de celeste elude a tres rivales
+13 Arquero mira la jugada desde su área
+14 Jugador salta a cabecear frente al arco
+15 Jugador de verde domina la pelota
+16 Carrera por la pelota entre dos jugadores
+17 Remate dentro del área
+18 Jugadores de verde y celeste disputan la pelota
+
+#sueno-celeste-femenino-2 | Fútbol femenino, Sueño Celeste
+X
+T Sueño Celeste Femenino, día 2: fútbol en Rafaela
+D Fotos del segundo día del torneo de fútbol femenino Sueño Celeste, Rafaela, 2025: partidos, tribuna y momentos de equipo.
+1 Jugadoras saltan por la pelota junto al arco
+2 Arquera se queda con la pelota
+3 Árbitro corre entre las jugadoras
+4 Suplentes miran el partido desde el banco
+5 Jugadoras conversan al costado de la cancha
+6 Jugadora de perfil frente a una bandera azul
+7 Jugadora de blanco conduce la pelota
+8 Arquera da indicaciones junto al palo
+9 Jugadoras corren con el público de fondo
+10 Equipo reunido en ronda con su entrenador
+11 Hombre mira el partido detrás del alambrado
+12 Jugadoras corren detrás de la pelota
+13 Jugadora con gesto de sorpresa en el banco
+14 Jugadora de negro escapa de tres rivales
+15 Jugadoras festejan y se ríen
+16 Jugadora de celeste corre, vista detrás de una compañera
+17 Piernas de dos jugadoras y la pelota en el aire
+18 Dos jugadoras rivales miran hacia la cancha
+19 Grupo de chicos posa bajo los árboles
+20 Jugadora de azul con vincha blanca
+21 Arquera y delantera van a la pelota
+22 Pelota en la red y arquera en el piso
+
+#liga-universitaria-2 | Fútbol, Liga Universitaria de Rafaela
+T Liga Universitaria de Rafaela: fútbol de otoño
+D Fotos de fútbol de la Liga Universitaria en el Predio La Redó, Rafaela, 2024: tonos ocres de otoño, ataques y definiciones.
+1 Jugador número 4 de espaldas mira la jugada
+2 Defensor observa un ataque del equipo rival
+3 Arquero se estira para atajar
+4 Festejo frente al arco
+5 Jugadores amontonados en el área
+6 Jugador remata desde lejos
+7 Dos jugadores traban la pelota
+8 Pelota en el aire sobre el área
+9 Arquero de rojo se tira al piso
+10 Jugador de negro elude a su rival
+11 Jugador de celeste corre a la pelota
+12 Remate frente al arquero
+13 Arquero se tira a los pies del delantero
+14 Jugador de celeste patea
+15 Jugador de verde lleva la pelota
+16 Jugadores disputan la pelota en mitad de cancha
+17 Jugador protege la pelota
+18 Arquero mira la pelota que se va
+19 Definición dentro del área
+20 Jugadores saltan a cabecear
+21 Jugador de verde remata frente a un entrenador de espaldas
+
+#sueno-celeste-femenino-3 | Fútbol femenino, Sueño Celeste
+X
+T Sueño Celeste Femenino, día 3: fútbol en Rafaela
+D Fotos del tercer día del torneo de fútbol femenino Sueño Celeste, Rafaela, 2025: últimos partidos y retratos de las jugadoras.
+1 Jugada frente al arco
+2 Dos jugadoras corren por la pelota
+3 Jugadora de blanco y rojo patea
+4 Jugadoras disputan la pelota en el aire
+5 Arquera de negro sonríe junto a sus compañeras
+6 Jugadora de violeta escapa con la pelota
+7 Arquera sentada en el césped con la cabeza baja
+8 Equipos de rojo y violeta en plena jugada
+9 Jugadora domina la pelota con la rodilla
+10 Dos jugadoras traban con fuerza
+11 Vista general del partido
+12 Jugadora de violeta avanza entre rivales
+13 Jugadora conduce la pelota hacia el arco
+14 Jugadoras disputan un lateral junto al árbitro
+15 Tres jugadoras miran el partido de perfil
+16 Jugadoras esperan un tiro de esquina
+17 Marca cuerpo a cuerpo en el área
+18 Arquera en el piso frente a la pelota
+19 Festejo de jugadoras en el piso
+20 Dos jugadoras posan abrazadas junto a un árbol
+21 Retrato bajo los árboles
+22 Dos jugadoras sonríen a cámara
+23 Retrato de una arquera de trenzas
+24 Dos jugadoras posan juntas
+
+#liga-universitaria-3 | Fútbol, Liga Universitaria de Rafaela
+T Liga Universitaria de Rafaela: fútbol al caer la tarde
+D Fotos de fútbol de la Liga Universitaria en el Predio La Redó, Rafaela, 2024: luz baja, jugadas en el área y duelos en el medio.
+1 Jugadores saltan frente al arco
+2 Dos jugadores disputan la pelota
+3 Arco y red vistos desde el borde de la cancha
+4 Tiro de esquina con el área llena
+5 Vista general del partido
+6 Jugador de verde corre a buscar la pelota
+7 Jugadores de espaldas frente al arco
+8 Arquero con la pelota en las manos
+9 Jugador de negro protege la pelota
+10 Pelota en el aire en mitad de cancha
+11 Jugador de verde cubre la pelota
+12 Cancha vista desde el córner
+13 Jugadores a contraluz esperan la jugada
+14 Ataque por el costado del área
+15 Jugador de negro elude a dos rivales
+16 Festejo de gol con el arquero en el piso
+17 Jugadores se miden por la pelota
+18 Jugador de azul avanza entre rivales
+
+#drift-vikingos | Drift en Rafaela
+T Drift Vikingos en el Autódromo de Rafaela
+D Fotos de Drift Vikingos en el Autódromo Ciudad de Rafaela, 2025: autos de drift, humo, pilotos y público.
+1 Dos autos derrapan juntos y levantan tierra
+2 Semáforo y boxes en la recta del autódromo
+3 Dos autos listos para largar bajo un arco inflable
+4 Auto blanco de drift frente al público
+5 Auto azul con piloto de casco amarillo
+6 Auto amarillo derrapa entre el polvo
+7 Auto gris derrapa junto a las gomas
+8 Auto blanco clásico derrapa entre el polvo
+9 Auto amarillo visto de atrás, con humo en las ruedas
+10 Semáforo de largada, primer plano
+11 Sombras de personas sobre el asfalto
+12 Piloto en su auto azul habla con un asistente
+13 Piloto espera dentro de su auto
+14 Manos de un piloto al volante
+15 Mujer con sombrero de paja en el autódromo
+16 !Familia mira un auto deportivo
+17 !Chicos caminan entre autos clásicos
+18 Público festeja con los brazos en alto
+19 Auto gris pasa frente a los árboles
+20 Auto amarillo en la pista
+21 Auto blanco y negro a lo lejos en la recta
+22 Auto claro a lo lejos en la pista
+23 Auto amarillo con el baúl abierto en la largada
+24 Auto derrapa en la curva frente al público
+25 Dos autos derrapan en tándem
+26 Curva vacía con marcas de goma
+27 Público camina por la entrada del autódromo
+
+#liga-universitaria-6 | Fútbol, Liga Universitaria de Rafaela
+T Liga Universitaria de Rafaela: Copa SanCor Salud
+D Fotos de fútbol de la Copa SanCor Salud de la Liga Universitaria en el Predio La Redó, Rafaela, 2024: el partido y el festejo.
+1 Logo de la Copa SanCor Salud, Liga Deportiva Universitaria de Rafaela
+2 Jugador elude a tres rivales
+3 Tres jugadores corren detrás de la pelota
+4 Jugador hace un lateral
+5 Dos jugadores van a buscar la pelota
+6 Salto por la pelota en el área
+7 Jugador en el piso durante una jugada
+8 Arquero mira el juego desde su área
+9 Jugador de blanco lleva la pelota
+10 Jugador de negro despeja
+11 Jugador de negro encara en el área
+12 Equipo de negro festeja abrazado
+13 Jugadores persiguen la pelota
+14 Dos jugadores cabecean en el aire
+15 Jugador de blanco se prepara para recibir
+16 Saludo entre jugadores después del partido
+17 Jugadores corren en mitad de cancha
+18 Remate dentro del área
+19 Jugador patea una pelota alta
+20 Pelota en el aire en mitad de cancha
+21 Jugadores esperan un centro
+22 Arquero salta contra la red
+23 Arquero gana la pelota en el aire
+24 Jugador número 15 remata
+25 Jugadores van fuerte a la pelota
+26 Jugador de blanco mira una falta
+27 Área llena en un tiro de esquina
+28 Arquero atento a un remate
+
+#futbol-5-unraf | Fútbol 5 UNRaf
+T Fútbol 5 UNRaf: fotos nocturnas en La Cañada
+D Fotos nocturnas del torneo de Fútbol 5 de la UNRaf en el Predio La Cañada, Rafaela, 2026: jugadas, amigos y cancha iluminada.
+1 Cancha de fútbol 5 iluminada de noche
+2 Dos jugadores disputan la pelota de pecho contra la red
+3 Jugador sonríe al costado de la cancha
+4 Tres jugadores luchan por la pelota
+5 Jugador de azul de espaldas con la pelota
+6 Jugador número 10 encara entre rivales
+7 Jugador de azul lleva la pelota
+8 Dos jugadores van a la pelota
+9 Arquero agachado frente al arco
+10 Jugador de rojo elude a su rival
+11 Jugador de espaldas con camiseta roja y negra
+12 Jugador de rojo frente al número 10
+13 Jugador ayuda a otro a levantarse
+14 Vista de la cancha con los reflectores
+15 Jugada a lo lejos bajo los reflectores
+16 Jugador de azul encara frente al arco
+17 Dos jugadores disputan la pelota en la noche
+18 Marca cuerpo a cuerpo en la cancha
+19 Jugador domina la pelota
+20 Arquero solo en su arco, a lo lejos
+21 Jugadores en mitad de cancha, plano general
+22 Partido visto desde la línea lateral
+23 Jugador de espaldas mira la jugada
+24 Arquero de rojo junto al arco
+25 Jugadores en ataque bajo las luces
+26 Jugadores caminan por la cancha
+27 Dos jugadores esperan junto al arco
+28 Arquero y delantero frente a frente
+29 Dos jugadores forcejean por la pelota
+30 Jugador de celeste marca a un rival
+31 Jugador de negro lleva la pelota
+32 Jugador de celeste estira la pierna
+33 Jugador con la camiseta argentina protege la pelota
+34 Jugador patea con botines amarillos
+35 Arquero de rojo parado en el arco
+36 Jugador con la camiseta argentina, de espaldas
+37 Jugador cabecea en el aire
+38 Jugadores van al piso por la pelota
+39 Jugador sentado en el césped habla con otro
+40 Jugadores en plena marca
+41 Jugador de blanco pisa la pelota
+42 Jugador de espaldas a contraluz
+43 Jugador de blanco mira hacia la red
+44 Tres jugadores pelean la pelota
+45 Jugador por pegarle a la pelota en el aire
+46 Piernas de un jugador y la pelota
+47 Dos jugadores disputan la pelota junto a la red
+48 Jugador de azul en la cancha iluminada
+49 Jugadores corren en ataque
+50 Partido a lo lejos, con la cancha casi vacía
+51 Reflector sobre la cancha de noche
+52 Jugador de blanco solo en la cancha
+53 Vista abierta de la cancha
+54 Jugador en mitad de cancha con la pelota
+55 Línea lateral y arco al fondo
+56 Jugadores repartidos en la cancha
+57 Partido visto desde lejos
+58 Jugador de blanco corre junto a la línea
+59 Jugador de blanco espera en su posición
+60 Jugador trota mientras sigue el juego
+61 Jugadores en ronda en mitad de cancha
+62 Jugadores se mueven bajo los reflectores
+63 Grupo de jugadores junto al arco
+64 Jugadores en fila frente al arco
+65 Dos jugadores marcan al que lleva la pelota
+66 Jugador con la camiseta argentina mira el juego
+67 Jugador de rojo controla la pelota frente al arco
+68 Jugador de negro y rojo lleva la pelota
+69 Arquero de azul espera el remate
+70 Retrato del jugador de azul en el arco
+71 Dos jugadores juntos en el arco
+72 Jugadores frente a la red lateral
+73 Jugadores corren hacia la pelota
+74 Jugadores se empujan en la marca
+75 Jugador de rojo patea
+76 Jugada a lo lejos con poca luz
+77 Jugador solo bajo el reflector
+78 Marca junto a la línea lateral
+79 Jugadores amontonados por la pelota
+80 Jugadores avanzan por la banda
+81 Ataque por la banda, visto desde la línea
+82 Jugadores repartidos en defensa
+83 Jugador patea en una cancha iluminada
+84 Jugadores corren hacia la pelota junto al arco
+85 Jugador de rojo con la pelota, a lo lejos
+86 Tiro de esquina de noche
+87 Dos jugadores esperan un centro
+88 Jugadores vistos de espaldas en ataque
+89 Jugadores de pie frente al arco
+
+#liga-universitaria-7 | Fútbol, Liga Universitaria de Rafaela
+T Liga Universitaria de Rafaela: fútbol bajo cielo nublado
+D Fotos de fútbol de la Liga Universitaria en el Predio La Redó, Rafaela, 2024: cielo nublado, pases largos y charla al costado.
+1 Jugadores repartidos en la cancha
+2 Jugador número 7 mira a dos rivales por la pelota
+3 Jugador número 17 sigue la pelota en el aire
+4 Dos jugadores disputan la pelota en la línea
+5 Jugadores corren hacia la pelota
+6 Jugador de celeste despeja de volea
+7 Remate frente al arquero
+8 Jugador de verde salta a cabecear
+9 Ataque dentro del área
+10 Jugadores corren a buscar una pelota larga
+11 Jugador de celeste escapa de la marca
+12 Jugadores de verde y blanco disputan la pelota
+13 Barrida para sacar la pelota
+14 Jugador de negro lleva la pelota
+15 Jugador número 18 da un pase
+16 Partido visto desde lejos, con pastizales detrás
+17 Dos jugadores saltan por la pelota
+18 Jugador de negro remata frente al arquero
+19 Jugadores rodean la pelota
+20 Tres hombres miran y señalan al costado de la cancha
+21 Vista general de un ataque
+22 Jugador de celeste patea un tiro de esquina
+23 Jugador por rematar en soledad
+24 Jugador número 2 camina hacia el área
+25 Jugador de azul protege la pelota
+26 Jugadores saltan junto al árbitro
+27 Jugador estira la pierna para llegar a la pelota
+28 Jugadores de verde y blanco en la línea lateral
+29 Jugador lleva la pelota en las manos junto al árbitro
+30 Arquero ataja, visto desde atrás de la red
+
+#recibida-de-cata-pavletich | Recibida
+T Recibida de Cata Pavletich: fotos de graduación
+D Fotos de la recibida de Cata Pavletich en la Universidad Nacional de Rafaela, 2025: la defensa del trabajo final, los abrazos y el festejo.
+1 Estudiante expone su trabajo final, en blanco y negro
+2 Estudiante frente a la pantalla del aula
+3 Mujer escucha la presentación
+4 Joven de brazos cruzados en el aula
+5 Mujer de rulos saca una foto con el celular
+6 Celular que filma la presentación
+7 Hombre escucha entre el público
+8 Presentación vista desde el fondo del aula, en blanco y negro
+9 Celular con el nombre Catalina Pavletich en pantalla
+10 Estudiante de perfil, en blanco y negro
+11 Joven con camiseta de básquet escucha
+12 !Hombre con un bebé en el aula
+13 Dos mujeres escuchan sentadas
+14 Mujer de pelo recogido, de perfil
+15 Dos amigas sonríen a cámara
+16 Mujer sonríe en su banco
+17 Mujer de anteojos mira la exposición
+18 Dos jóvenes atentos a la presentación
+19 Mujer de anteojos escucha en el aula
+20 Mujer de rulos filma con el celular
+21 Dos mujeres se ríen durante la exposición
+22 Dos docentes escuchan sentadas
+23 !Mujer con un bebé en brazos
+24 Mujer de negro y anteojos mira hacia un costado
+25 Mujer emocionada con la mano en la cara
+26 Hombre de remera verde escucha
+27 Mujeres aplauden al final
+28 Mujer sonríe con una botella blanca
+29 Abrazo después de aprobar, en blanco y negro
+30 Abrazo entre amigas en el aula
+31 Dos mujeres se abrazan, en blanco y negro
+32 Abrazo emocionado con la graduada
+33 Abrazo largo en el aula vacía
+34 Graduada con el jurado frente al pizarrón
+35 Graduada con un ramo de flores
+36 Primer plano de la graduada con sus flores
+37 Dos amigas con marcos de Me recibí
+38 Tres amigas posan con marcos de graduación
+39 Dos amigas en el marco Licenciada Pavletich
+40 Pareja de amigas frente al cartel de la UNRaf
+41 Amigos posan debajo del logo de la UNRaf
+42 Tres amigas sonríen dentro del marco
+43 Graduada con el marco y espuma, en blanco y negro
+44 Graduada cubierta de espuma con el marco
+45 Graduada levanta una bengala de humo rojo
+46 Graduada se ríe dentro del marco
+47 Graduada con el marco entre papelitos
+48 Graduada muestra una lata a cámara
+49 Graduada con un cartel y una lata en la mano
+
+#recibida-de-mica-chiaraviglio | Recibida
+T Recibida de Mica Chiaraviglio: fotos de graduación
+D Fotos de la recibida de Mica Chiaraviglio, Licenciada en Industrias Alimentarias, en la UNRaf, 2025: espuma, humo de color y amigos.
+1 Graduada abre los brazos cubierta de espuma
+2 Graduada con cartel Decime licenciada frente a la UNRaf
+3 Graduada se ríe mientras le tiran harina
+4 Graduada con una bengala de humo rosa
+5 Graduada posa con cuatro amigos
+6 Graduada y amigos con el marco de Licenciada
+7 Grupo grande posa frente a la universidad
+8 Graduada dentro del marco con su nombre
+
+#pablo-peralta-y-dana-dominguez | Recibida
+T Recibida de Pablo y Dana: fotos de graduación
+D Fotos de la recibida de Pablo Peralta y Dana Dominguez en la UNRaf, 2026: la defensa, los abrazos con la familia y el festejo con pintura.
+1 Aula durante la presentación final
+2 Dos estudiantes esperan junto a la puerta
+3 Graduados posan con el jurado
+4 Estudiantes frente al jurado con la pantalla de Gracias
+5 Abrazo de los dos graduados
+6 Graduados posan frente a la pantalla
+7 Graduado levanta los brazos al salir del aula
+8 Graduado festeja mientras la familia aplaude
+9 Abrazo familiar después de aprobar
+10 Amigos saludan al graduado
+11 Abrazo emocionado entre dos hombres
+12 Graduado abrazado por un familiar
+13 Graduada con un ramo de flores
+14 !Graduada posa con su familia
+15 Abrazo con un ramo de lirios
+16 Amigas se abrazan mientras otros sonríen
+17 Dos amigas en el marco de Me recibí
+18 Graduada abraza a un joven a contraluz
+19 Graduados con sus marcos de cartón
+20 Graduado con el marco Licenciado en AGI
+21 Graduada dentro del marco rosa
+22 Graduados frente al edificio de la UNRaf
+23 Graduado recibe huevos y harina en la cabeza
+24 Graduada cubierta de espuma y pintura rosa
+25 Amigas le tiran polvo de color a la graduada
+26 Graduado en el piso durante el festejo
+27 Graduados se ríen bajo la espuma
+28 Espuma y pintura sobre los dos graduados
+29 Graduados festejan entre salpicaduras
+30 Graduado se ríe sentado en el pasto
+31 Graduada con una bengala de humo rosa
+32 Graduados bailan entre polvo de color
+33 Graduados se ríen cubiertos de polvo
+34 Abrazo entre una nube de polvo blanco
+35 Graduados posan cubiertos de pintura
+36 Abrazo de los graduados entre el polvo
+37 Graduados saludan con los brazos en alto
+
+#guillermina-lamy | Guillermina Lamy, retrato artístico
+T Guillermina Lamy: retratos con flauta y velo
+D Retratos artísticos de la flautista Guillermina Lamy en el bosque, 2026: velo blanco, vestido turquesa y luz de atardecer.
+1 Flautista cubierta con un velo blanco toca en el bosque
+2 Flautista con velo y vestido turquesa entre los árboles
+3 Mujer con velo toca la flauta de perfil
+4 Mujer con velo levanta la flauta hacia el cielo
+5 Primer plano de la flautista con el velo
+6 Mujer con velo camina entre rayos de sol
+7 Mujer con velo gira en el camino del bosque
+8 Mujer con velo y vestido en movimiento
+
+#paloma-1 | Retratos infantiles y danza
+X
+T Paloma: retratos y danza
+D Retratos de Paloma al atardecer y en su muestra de danza, 2025: fotografía infantil con luz natural y de escenario.
+1 Nena de espaldas mientras la peinan
+2 Nena mira hacia abajo, primer plano
+3 Nena dibuja mientras la peinan
+4-21 Retrato de nena con trenza al atardecer
+22-25 Nena baila en el escenario
+26-28 Nena con traje azul y ramo de flores
+29 Trenza de espaldas, primer plano
+30 Nena de espaldas con plumas celestes
+31 Nena con flores frente al teatro
+
+#duo-lamy-sanchez | Dúo Lamy Sánchez, sesión de fotos
+T Dúo Lamy Sánchez: sesión de fotos en el bosque
+D Sesión de fotos del Dúo Lamy Sánchez en el bosque, 2026: flauta, guitarra y bombo entre los árboles, con luz de atardecer.
+1 Flautista posa con su flauta en el bosque
+2 Flautista toca de perfil entre los árboles
+3 Flautista sonríe con la flauta en la mano
+4 Flautista toca en un sendero
+5 Guitarrista de pie con la guitarra apoyada
+6 Guitarrista de anteojos posa en el bosque
+7 Manos sobre el mango de la guitarra
+8 Guitarrista toca de pie
+9 Dúo posa abrazado con sus instrumentos
+10 Dúo en el sendero, plano general
+11 Dúo de cuerpo entero con flauta y guitarra
+12 Dúo toca en el camino del bosque
+13 Flautista y guitarrista tocan juntos
+14 Dúo toca entre los árboles
+15 Dúo en plena música, plano medio
+16 Flautista concentrada, plano medio
+17 Guitarrista mira su instrumento
+18 Flautista toca con el sendero detrás
+19 Guitarrista mira hacia un costado
+20 Flautista mira a cámara mientras toca
+21 Flautista posa con la flauta cruzada
+22 Guitarrista toca en cuclillas junto a un árbol
+23 Trío con flauta, bombo y guitarra se ríe
+24 Trío posa en el sendero
+25 Trío de pie con sus instrumentos
+26 Trío a lo lejos en el camino
+27 Trío posa mirando a cámara
+28 Guitarrista sobre un tronco entre rayos de sol
+29 Guitarrista apoya el pie en un tronco caído
+30 Guitarrista toca con luz dorada
+31 Guitarrista solo en el bosque
+32 Dúo sobre un tronco con luz de atardecer
+33 Dúo sobre un tronco, en blanco y negro
+34 Guitarrista de pie y flautista sentada en un tronco
+35 Flautista sentada toca en el bosque
+36 Flautista de cerca con luz cálida
+37 Retrato de la flautista con la flauta en el hombro
+38 Percusionista con bombo entre sombras
+39 Percusionista toca el bombo
+40 Percusionista con los palillos en las manos
+41 Trío de pie en un claro
+42 Trío en el bosque, plano general
+43 Trío posa con flauta, guitarra y bombo
+44 Trío entre los árboles, plano horizontal
+45 Trío sonríe a cámara, plano medio
+46 Trío enmarcado por los árboles
+47 Retrato del guitarrista de perfil
+48 Retrato de la flautista sonriente
+49 Retrato del percusionista con camisa blanca
+50 Trío toca visto entre los troncos
+51 Trío toca en el bosque
+52 Trío en plena música, a lo lejos
+53 Los tres músicos abrazados
+
+#isa-ibarra | Sesión de embarazo
+T Isabella: sesión de fotos de embarazo
+D Sesión de fotos de embarazo al aire libre, 2025: una pareja, la ecografía y la ropita de Isabella, con luz de atardecer.
+1 Manos en forma de corazón sobre la panza
+2 Pareja abrazada, con la panza a la vista
+3 Pareja se besa y muestra la ecografía en el celular
+4 Muñeco tejido y vestido coral sobre la panza
+5 Pareja de la mano en el parque
+6 Hombre arrodillado acaricia la panza
+7 Hombre apoya la cara en la panza
+8 Pareja se besa entre los árboles
+9 Ropa de bebé sobre el pasto
+10 Embarazada de perfil con las manos en la panza
+11 Pareja se ríe abrazada
+12 Embarazada sonríe a cámara
+13 Hombre besa la panza
+14 Pareja se ríe con el muñeco en la mano
+15 Pareja se besa con las manos en la panza
+16 Pareja mira la panza
+17 Pareja vista entre flores rojas
+18 Pareja a contraluz con flores adelante
+19 Pareja camina de la mano entre flores
+20 Pareja muestra la ropita del bebé
+21 Ecografía en primer plano con la pareja detrás
+22 Pareja se ríe con la ecografía en la mano
+23 Pareja mira la ecografía en el celular
+24 Beso detrás de la ecografía
+25 Embarazada de perfil entre los árboles
+26 Pareja abrazada en el parque al atardecer
+27 Pareja abrazada a contraluz
+
+#bailarina | Retratos infantiles
+X
+T Bailarina: retratos infantiles
+D Retratos de una nena con tutú rosa, 2024: fotografía infantil al aire libre, con baile y sonrisas.
+1 Nena con tutú rosa y los brazos en alto
+2 Nena hace equilibrio en un pie
+3 Nena de espaldas con los brazos abiertos, en blanco y negro
+4 Nena con tutú mira por sobre el hombro
+5 Nena con tutú de cuerpo entero
+6 Nena infla los cachetes
+7 Nena se ríe, en blanco y negro
+8 Nena sonríe a cámara
+9 Nena mira hacia un costado
+10 Nena de musculosa blanca sonríe
+11 Nena hace una reverencia con el tutú
+
+#guillermina-lamy-1 | Guillermina Lamy, retrato
+T Guillermina Lamy: retratos con flauta en el bosque
+D Retratos de la flautista Guillermina Lamy en el bosque, 2026: vestido estampado, hiedra verde, movimiento y flauta traversa.
+1 Mujer de vestido largo con las manos en el pecho, entre la hiedra
+2 Mujer mira hacia abajo en el bosque
+3 Mujer pelirroja de pie entre plantas
+4 Mujer se abraza a sí misma entre la hiedra
+5 Mujer de perfil con vestido estampado
+6 Mujer a lo lejos rodeada de verde
+7 Mujer gira en el bosque
+8 Mujer camina con el vestido en movimiento
+9 Mujer baila entre la hiedra
+10 Mujer de espaldas con los brazos abiertos
+11 Mujer gira y sonríe
+12 Flautista de cuerpo entero entre la hiedra
+13 Flautista toca de perfil
+14 Mujer sostiene la flauta y mira hacia abajo
+15 Flautista en el bosque, plano general
+16 Flautista toca con la hiedra detrás
+17 Flautista a lo lejos en el bosque
+18 Flautista de perfil, plano medio
+19 Flautista con la flauta hacia arriba y fondo en movimiento
+20 Flautista concentrada entre las hojas
+21 Flautista toca de frente
+22 Flautista levanta la flauta
+23 Flautista inclinada hacia atrás mientras toca
+24 Mujer posa con la flauta entre las manos
+25 Mujer apoya la flauta en el hombro
+26 Mujer con la flauta hacia abajo
+27 Flautista de costado con el pelo largo
+28 Flautista vista de espaldas a medias
+29 Mujer arrodillada entre la hiedra con la flauta
+30 Mujer sentada entre las plantas
+31 Flautista toca arrodillada
+32 Flautista arrodillada con la flauta en alto
+33 Flautista sonríe entre la hiedra
+34 Mujer arrodillada con la mano en la mejilla
+
+#halloween | Retratos infantiles
+X
+T Halloween: retratos infantiles
+D Retratos de una nena disfrazada de bruja para Halloween, 2024: sombrero violeta, escoba y maquillaje.
+1 Nena disfrazada de bruja de noche
+2 Nena mientras la maquillan
+3 Nena disfrazada hace un gesto de susto
+4 Nena con sombrero violeta de bruja
+5 Nena de espaldas con vestido negro
+6 Nena con sombrero de bruja grita
+7 Detalle del vestido y los collares
+8 Nena con sombrero de bruja sonríe
+9 Nena con sombrero y escoba
+
+#pedida-juan-mica | Pedida de casamiento
+T Juan y Mica: fotos de pedida de casamiento
+D Fotos de la pedida de casamiento de Juan y Mica, 2026: la sorpresa, el anillo, las flores y los abrazos en un parque.
+1 Hombre arrodillado propone casamiento en el parque
+2 Pareja con flores después de la propuesta
+3 Pareja muestra el anillo con un ramo de flores
+4 Pareja sonríe con el anillo
+5 Pareja se besa en el parque
+6 Pareja abrazada, en movimiento
+7 Hombre le pone el anillo
+8 Mujer mira su anillo
+9 Hombre le besa la mano
+10 Primer plano del anillo de compromiso
+11 Mujer sonríe mientras le besan la mano
+12 Mujer en brazos de su pareja se ríe
+13 Pareja se besa, primer plano
+14 Pareja se mira de cerca
+15 Mujer muestra el anillo a cámara
+16 Pareja camina de la mano
+17 Manos entrelazadas con el anillo
+18 Pareja se mira y se toma de la mano
+19 Mujer abrazada al brazo de su pareja
+20 Pareja mira hacia un costado
+21 Mujer sonríe detrás del hombro de su pareja
+22 Pareja abrazada entre los árboles
+23 Pareja abrazada sonríe a cámara
+24 Mujer se ríe en un abrazo
+25 Pareja se ríe abrazada
+26 Hombre mira al cielo mientras la abraza
+27 Pareja abrazada en el parque
+28 Pareja abrazada, plano medio
+29 Manos con el anillo sobre el abrazo
+30 Pareja abrazada con los árboles detrás
+31 Pareja se besa junto a una enredadera
+32 Pareja abrazada con flores
+33 Pareja baila, en movimiento
+
+#paloma | Retratos infantiles
+X
+T Paloma: retratos infantiles
+D Retratos de Paloma al sol, 2025: fotografía infantil espontánea, con luz natural.
+1-3 Nena con rodetes juega en la vereda
+4 Nena con rodetes mira a cámara
+5 Ojos de una nena, primer plano
+6 Nena dibuja con tiza en la vereda
+
+#dia-de-la-tradicion | Retratos infantiles
+X
+T Día de la Tradición: retratos infantiles
+D Retratos de una nena vestida de paisana para el Día de la Tradición, 2025: pollera roja, trenzas y luz de tarde.
+1 Nena mientras la peinan
+2 Nena hace girar su pollera roja
+3 Nena con vestido de paisana
+4 Nena de trenzas de perfil
+5 Nena de trenzas mira a cámara
+6 Nena con pollera roja en la vereda
+7 Nena posa con su vestido de paisana
+
+#duo-lamy-sanchez-1 | Dúo Lamy Sánchez, sesión de fotos
+T Dúo Lamy Sánchez: flauta y guitarra al sol
+D Sesión de fotos del Dúo Lamy Sánchez al aire libre, 2026: vestido turquesa, guitarra criolla, flauta y sol entre los árboles.
+1 Dúo posa bajo los árboles con guitarra y flauta
+2 Dúo de pie en el parque
+3 Guitarrista y flautista tocan frente a frente
+4 Dúo toca con luz de tarde
+5 Flautista de espaldas con el pelo al sol
+6 Guitarrista de espaldas y flautista tocan
+7 Dúo toca, visto desde atrás
+8 Flautista de vestido turquesa en el parque
+9 Flautista a contraluz, plano general
+10 Flautista toca de perfil
+11 Flautista toca con la flauta en alto
+12 Flautista se inclina hacia atrás mientras toca
+13 Flautista con el pelo en movimiento
+14 Retrato de la flautista entre sombras
+15 Detalle de las manos con la flauta
+16 Flautista mira hacia arriba
+17 Flautista con el sol en la cara
+18 Flautista toca con el sol detrás
+19 Flautista a contraluz entre los árboles
+20 Flautista de cuerpo entero al atardecer
+21 Flautista mira hacia atrás con la flauta en la mano
+22 Flautista de costado con la flauta en el hombro
+23 Flautista toca de costado con el sol detrás
+24 Flautista posa con la flauta vertical
+
+#4-anos-de-paloma | Retratos infantiles
+X
+T 4 años de Paloma: retratos infantiles
+D Retratos de Paloma por sus 4 años, 2025: fotografía infantil y familiar en la plaza, con luz de tarde.
+1 Nena acostada en la vereda
+2 Nena con moño apoya la cara en la mano
+3 Nena acostada mira a cámara
+4 Nena en cuclillas
+5-7 Nena sentada en la plaza
+8 Nena apoya la cabeza en un banco
+9 Nena sentada mira hacia abajo
+10 Moño en el pelo, primer plano
+11 Nena gira con su pollera
+12 Nena de pie en el pasto
+13 Nena en brazos de una mujer
+14 Nena le da un beso a un hombre
+
+#calesita | Retratos infantiles
+X
+T Calesita: retratos infantiles
+D Fotos de una nena en la calesita, 2024: luces violetas, caballitos y juegos de noche.
+1-2 Nena en un caballito de la calesita
+3-4 Nena sonríe en la calesita
+5 Nena juega en una máquina de videojuegos
+6 Nena come un cupcake azul
+7 Nena en la calesita mira a cámara
+8 Nena saluda desde la calesita
+9-11 Nena en un caballito con luces violetas
+
+#duo-lamy-sanchez-2 | Dúo Lamy Sánchez, sesión de fotos
+T Dúo Lamy Sánchez: retratos al atardecer
+D Retratos del Dúo Lamy Sánchez en un banco del bosque, 2026: flauta, guitarra, vestido turquesa y últimas luces de la tarde.
+1 Dúo sentado en un banco del bosque
+2 Guitarrista y flautista juntos en el banco
+3 Flautista apoya la cabeza en el guitarrista
+4 Dúo sentado con sus instrumentos
+5 Flautista se ríe junto al guitarrista
+6 Flautista y guitarrista tocan sentados
+7 Dúo se mira mientras toca
+8 Flautista de vestido turquesa toca junto al guitarrista
+9 Dúo en plena música, con luz dorada
+10 Dúo toca en el banco, plano general
+11 Flautista toca, primer plano
+12 Guitarrista mira su guitarra, primer plano
+13 Dúo toca entre los árboles
+14 Dúo posa con la guitarra en vertical
+15 Dúo sonríe sentado en el bosque
+16 Flautista cierra los ojos junto al guitarrista
+17 Dúo abrazado sonríe a cámara
+18 Dúo abrazado con la guitarra
+
+#paloma-2 | Retratos infantiles
+X
+T Paloma: retratos con burbujas
+D Retratos de Paloma jugando con burbujas, 2025: fotografía infantil espontánea, con luz natural.
+1-5 Nena juega con una pistola de burbujas
+6 Nena sentada en la vereda con burbujas
+7 Nena mira las burbujas
+8-11 Nena corre por la vereda
+12 Nena entre burbujas
+13 Nena corre y se ríe
+
+#duo-lamy-sanchez-3 | Dúo Lamy Sánchez, sesión de fotos
+T Dúo Lamy Sánchez: sesión de fotos entre árboles
+D Sesión de fotos del Dúo Lamy Sánchez en el bosque, 2026: quena, flauta y guitarra sobre un tronco caído y en el sendero.
+1 Flautista sentada en un tronco con la flauta en la mano
+2 Guitarrista toca y mira hacia un costado
+3 Flautista toca sentada en un tronco
+4 Flautista en el bosque, plano general
+5 Dúo toca sobre un tronco caído y se mira
+6 Quena y guitarra en el bosque
+7 Dúo toca sentado en el tronco
+8 Flautista y guitarrista entre las plantas
+9 Dúo en plena música sobre el tronco
+10 Dúo toca, con ramas secas adelante
+11 Guitarrista mira su guitarra
+12 Flautista toca con la cabeza inclinada
+13 Dúo sentado sonríe a cámara
+14 Dúo sobre el tronco, plano vertical
+15 Flautista mira hacia arriba junto al guitarrista
+16 Dúo visto entre las hojas
+17 Guitarrista toca solo en el tronco
+18 Retrato del guitarrista con anteojos
+19 Guitarrista en el bosque, plano general
+20 Flautista de pie entre los árboles
+21 Flautista posa con la flauta en la mano
+22 Flautista toca de pie en el bosque
+23 Dúo posa con luz de atardecer detrás
+24 Dúo de pie en el bosque
+25 Dúo abrazado entre los árboles
+26 Dúo sonríe con sus instrumentos
+27 Dúo se ríe en el bosque dorado
+28 Quena y guitarra, plano medio
+29 Dúo toca de pie con luz dorada
+30 Dúo toca y se mueve en el bosque
+31 Guitarrista le da un beso a la flautista
+32 Guitarrista lanza su guitarra al aire
+33 Guitarra en el aire sobre el músico
+34 Dúo juega con la guitarra en alto
+35 Dúo camina de espaldas por el sendero
+36 Dúo se aleja por el sendero
+37 Dúo toca en el sendero
+38 Dúo a lo lejos en el camino arbolado
+39 Dúo posa junto a una baranda de madera
+40 Flautista de pie y guitarrista sentado en la baranda
+41 Guitarrista toca sentado en la baranda
+42 Guitarrista concentrado, plano medio
+43 Mujer toca la quena, primer plano
+44 Dúo toca junto a la baranda
+45 Dúo en el sendero del bosque
+
+#gaming-west-3 | Gaming West 3
+T Gaming West 3: fotos del evento en Rafaela
+D Fotos de Gaming West 3 en la Universidad Nacional de Rafaela, 2025: cosplay, videojuegos, realidad virtual, baile y torneos.
+1 Cosplay de un hombre con sombrero y sobretodo
+2 Manos en forma de W con el evento detrás
+3 Letras GW iluminadas con un cosplay sentado
+4 Público en una mesa con juegos y dibujos
+5 Pantalla con el logo de Gaming West 3
+6 Público juega en las máquinas arcade
+7 Vista del salón lleno durante el evento
+8 Público visto desde arriba con luz violeta
+9 Personas juegan frente a una pantalla gigante
+10 Hombre baila frente al público
+11 Dos personas juegan con una proyección
+12 Mujer usa un visor de realidad virtual
+13 Panel de invitados con luces cálidas
+14 !Joven con visor de realidad virtual
+15 Público bajo las luces violetas
+16 Personas bailan en la pista
+17 Dos personas juegan en un arcade
+18 Dos jóvenes juegan con joysticks
+19 Mujer baila frente a una pantalla de Just Dance
+20 Torneo de videojuegos con público
+21 Público mira a los jugadores del torneo
+22 Persona con visor de realidad virtual, de espaldas
+23 Jugadores en fila durante el torneo
+24 !Cosplay de peluca rosa en la pista
+25 Cosplay con máscara de hockey
+26 Cosplay de vestido azul posa en la pista
+27 Cosplay de payasa con abanico rojo
+28 Tres amigos posan con gorras de Mario y Luigi
+29 Cosplay de ninja amarillo
+30 Cosplay con máscara de cerdo
+31 Cosplay de elfa con traje azul
+32 Cosplay con sombrero de calavera
+33 Cosplay de pelo rosa y capa roja
+34 Cosplay de payaso, de perfil
+35 Cosplay de peluca azul junto a las letras GW
+36 Cosplay de guerrera frente a las letras GW
+37 Mujer sentada frente a la biblioteca de la UNRaf
+38 Cosplay con mochila y arco
+39 Cosplay de mago con capa azul
+40 Cosplay de peluca rosa, de espaldas
+41 Cosplay con máscara iluminada en la oscuridad
+42 Cosplay con máscara de hockey saluda
+43 Dos amigos con gorras rojas y verdes juegan
+44 Sala de computadoras con carteles de neón
+45 Jugadores bajo luces de neón rosa
+46 Jugadores con auriculares en fila
+47 Jugador en una computadora con luz rosa
+48 Sala gamer con piso iluminado de violeta
+49 Jugadora con auriculares sonríe
+50 Desfile de cosplay: payasa baila en la pasarela
+51 Desfile de cosplay: payasa con abanico
+52 !Desfile de cosplay: hombre de sobretodo y un nene
+53 Desfile de cosplay: dos personajes, uno con caja en la cabeza
+54 Desfile de cosplay: personaje de capa verde
+55 Desfile de cosplay: hechicero con capa roja
+56 Desfile de cosplay: guerrera con arco
+57 Cosplay con sombrilla rosa en el desfile
+58 Desfile de cosplay: personaje de negro
+59 Desfile de cosplay: personaje con máscara de cerdo
+60 Desfile de cosplay: personaje de pelo gris
+61 Desfile de cosplay: personaje de capa oscura
+62 Desfile de cosplay: personaje con máscara plateada
+63 Desfile de cosplay: personaje con sombrero de calavera
+64 Desfile de cosplay: personaje con traje rojo y verde
+65 Desfile de cosplay: personaje con pico de cuervo
+
+#5-anos-de-paloma | Cumpleaños infantil
+X
+T 5 años de Paloma: fotos de cumpleaños
+D Fotos del cumpleaños de 5 de Paloma, 2026: juegos, torta, familia y amigos. Fotografía de cumpleaños infantiles.
+1-9 Nena con campera negra y pollera violeta posa en la vereda
+10-20 Nenas en la mesa de maquillaje del cumpleaños
+21-24 Nena de espaldas con trenza violeta
+25-28 Nenas saltan en las camas elásticas
+29-31 Tobogán inflable
+32-34 Nenes juegan en el cumpleaños
+35-38 Nena salta en la cama elástica
+39-41 Nenes juegan al metegol
+42-50 Nenes en las camas elásticas
+51-52 Nenes en juegos infantiles
+53-55 Mujer con la cumpleañera en brazos
+56-67 Cumpleañera y amigos junto a la torta
+68-71 Cumpleañera con su torta
+72-84 Cumpleañera y familia junto a la torta
+85-87 Nena sobre un toro mecánico
+88-90 Nenas conversan en el cumpleaños
+91-93 Nena sobre un toro mecánico
+94-99 Nenes sentados en ronda
+100-105 Nenes bailan con luces de colores
+106 Nena de espaldas con el número 5 en el buzo
+107-110 Animadora con micrófono y nenes
+111-112 Vaso de souvenir del cumpleaños
+113-114 Nena con globos
+115-118 Cumpleañera al salir de la fiesta
+119 Nena junto a un muñeco azul
+
+#noche-de-las-universidades | Noche de las Universidades, UNRaf
+T Noche de las Universidades 2024: fotos en la UNRaf
+D Fotos de la Noche de las Universidades en la UNRaf, Rafaela, 2024: carreras, experimentos, arcade, proyecciones y atardecer en el campus.
+1 Bandera argentina junto a la universidad al anochecer
+2 Dos personas caminan hacia el edificio de la UNRaf
+3 Edificio de la UNRaf con cielo naranja de atardecer
+4 Tres jóvenes conversan y juegan con pelotas
+5 Hombre prepara la proyección en la fachada
+6 Jóvenes se ríen en el hall
+7 Visitantes recorren los stands de carreras
+8 Equipo de Biotecnología atiende su stand
+9 Stand de enfermería con un esqueleto
+10 Público en el hall visto desde arriba
+11 Manos eligen stickers sobre la mesa
+12 Hall de la universidad lleno de visitantes
+13 Hombre y mujer juegan con letras imantadas
+14 Joven usa un visor de realidad virtual
+15 Proyección de luces sobre la fachada de la UNRaf
+16 Dos hombres arman palabras con imanes
+17 Dos personas juegan en un arcade
+18 Manos ceban un mate
+
+#domingo-de-fierros | Domingo de fierros
+T Domingo de fierros: autos clásicos en Rafaela
+D Fotos de Domingo de fierros, encuentro de autos clásicos en Rafaela, 2024: fititos, motos, motores y detalles al sol.
+1 Motos rojas clásicas en fila
+2 Auto clásico gris visto de costado
+3 Parabrisas de un auto azul clásico
+4 Fiat 600 pintado a cuadros blancos y negros
+5 !Nene mira un auto azul
+6 Asientos blancos de un auto azul clásico
+7 Público recorre el encuentro
+8 Autos clásicos y público en la plaza
+9 Parrilla y faro de un auto clásico, primer plano
+10 Camioneta antigua oxidada con la puerta abierta
+11 Frente de autos clásicos plateado y celeste
+12 Fiat 600 blanco estacionado
+13 Fiat 600 azul de frente
+14 Motor de un auto rojo con el capó abierto
+15 Volante y tablero de un auto turquesa
+16 Auto turquesa y blanco, de costado
+17 Conductor en su auto turquesa rodeado de público
+18 Auto celeste con una bandera argentina
+19 Hombre con boina posa junto a su auto turquesa
+20 Motor cromado, primer plano
+21 Fiat 600 blanco, detalle de la ventana
+
+#5ta-jornada-ada-lovelace | Jornada Ada Lovelace, UNRaf
+X
+T 5ta Jornada Ada Lovelace en la UNRaf, Rafaela
+D Fotos de la 5ta Jornada Ada Lovelace en la Universidad Nacional de Rafaela, 2026: chicas, ciencia y tecnología.
+1-4 Alumnas llegan y juegan en la universidad
+5-8 Alumnas escuchan la charla en el aula
+9 Pantalla con participantes conectados por videollamada
+10-11 Alumnas participan en la charla
+12-20 Alumnas trabajan en grupo con lápiz y papel
+21-23 Docentes acompañan a las alumnas
+24 Mujer pega dibujos en el pizarrón
+25 Alumnas y docentes en el aula
+26 Remeras de Ada Lovelace Day dobladas
+27 Cajas del juego de go apiladas
+28 Libretas de regalo sobre la mesa
+
+#baby-shower | Baby shower
+T Baby shower: fotografía de eventos familiares
+D Fotos de un baby shower en 2025: decoración rosa con conejitos, juegos, torta y la espera de Isabella en familia.
+1 Embarazada posa junto a la torta y el cartel Baby Shower
+2 Conejo de decoración con el cartel Isabella
+3 Ecografías colgadas en un marco
+4 Torta con un conejito y el nombre Isabella
+5 Recuerdos con dibujos de conejitos
+6 Conejo de decoración con moño, primer plano
+7 Pareja abraza la panza junto a la torta
+8 Mujer festeja con el brazo en alto
+9 Dos hombres participan de un juego
+10 Invitados en ronda durante un juego
+11 Hombres con escarapelas rosas
+12 !Invitados se ríen con globos bajo la remera
+13 Hombres juegan con globos bajo la remera
+14 Embarazada y una amiga comparan sus panzas
+15 Tarjetas de juegos sobre la mesa
+16 Mujer se ríe con una tarjeta en la mano
+17 Mujer muestra una tarjeta a cámara
+18 Mano que escribe en una tarjeta
+19 Invitados sonríen en la mesa
+20 Embarazada lee una tarjeta
+21 Invitadas conversan en la mesa
+22 Embarazada sonríe de perfil
+23 Mesa dulce con el cartel Baby Shower
+24 Pareja conversa con los invitados
+25 Torta blanca con flores y conejito
+
+#joker-x-las-tipas | Joker en Cine Las Tipas
+T Joker x Las Tipas: fotos y video en Rafaela
+D Fotos y video de la acción por el estreno de Joker en el Cine Las Tipas, Rafaela, 2024: Joker y Harley en el cine y la ciudad.
+1 Joker y Harley pasean en un changuito
+2 Joker y Harley en las butacas del cine
+3 Joker y Harley en el cine, con el título Joker
+4 Joker y Harley sonríen a cámara
+5 Joker y Harley cantan frente a su cartel de luces
+6 Joker y Harley posan con micrófonos
+7 Joker y Harley bromean frente al cartel
+8 Joker y Harley actúan con los micrófonos
+9 Joker y Harley caminan de espaldas por la vereda
+10 Joker y Harley bailan en una escalera
+11 Joker y Harley muestran entradas a cámara
+12 Joker y Harley juegan alrededor de un poste
+13 Video resumen de la noche de estreno
+
+#unrefest | UNReFest
+T UNReFest 2024: fotos del festival de la UNRaf
+D Fotos del UNReFest en la Universidad Nacional de Rafaela, 2024: tarde de mate en el pasto, comida, sonido y bandas de noche.
+1 Público en el predio del festival
+2 Dos amigas sentadas en el pasto junto a un camión
+3 Amigos toman mate en el pasto
+4 Joven con las manos en la cabeza se ríe
+5 Manos que comparten un vaso
+6 Jóvenes atienden un puesto de comida
+7 Dos sonidistas en la consola
+8 Camión de la UNRaf al atardecer
+9 Grupos sentados en el pasto
+10 Pareja sentada en el pasto entre el público
+11 Amigos conversan sentados
+12 Músico se ríe en el escenario
+13 Guitarrista toca de noche
+14 Dos espectadores iluminados en la oscuridad
+15 Ilustraciones a la venta en la feria
+
+#dia-de-la-limonada-1 | Día de la Limonada, UNRaf
+X
+T Día de la Limonada 2025 en la UNRaf, Rafaela
+D Fotos del Día de la Limonada en la Universidad Nacional de Rafaela, 2025: estudiantes que crean y venden su propia limonada.
+1-6 Estudiantes trabajan en grupo en el aula
+7-10 Estudiantes preparan carteles y globos
+11 Estudiante infla un globo junto a la ventana
+12-14 Estudiantes escriben su proyecto
+15 Grupo de estudiantes sonríe a cámara
+16 Botella y vasos para preparar limonada
+17 Estudiantes eligen ingredientes
+18 Mano que elige ingredientes frescos
+19 Estudiantes reunidos en el hall
+20 Cartel Lemon hecho a mano
+21 Estudiantes arman su puesto con globos
+22 Vasos de limonada con el cartel de precio
+23 Cartel rosa de precios
+24 Rodajas de limón, primer plano
+25 Globos y vasos en el puesto
+26 Pin del Día de la Limonada, primer plano
+27 Vaso de limonada con naranja y menta
+28 Juradas conversan con los estudiantes
+29 Mano que completa una planilla
+30-36 Estudiantes presentan su puesto al jurado
+37-39 Entrega de premios en el aula
+40 Foto grupal de todos los participantes
+
+#bautismo | Bautismo
+X
+T Bautismo: fotografía de bautismos
+D Fotos de un bautismo, 2026: la ceremonia, la familia y los detalles. Fotografía de eventos familiares.
+1-3 Mujer con su beba en brazos en la iglesia
+4-5 Beba de vestido blanco, primer plano
+6 Sacerdote habla durante la misa
+7 Familia de pie en la iglesia
+8 Sacerdote bendice a la beba
+9-10 Sacerdote habla junto a la familia
+11 Misa vista desde los bancos
+12 Familia con la beba durante la ceremonia
+13 Unción de la beba, primer plano
+14 Sacerdote junto al cirio
+15 Interior de la iglesia llena
+16-18 Bautismo de la beba en la pila
+19-20 Familia sentada en la iglesia
+21-22 Padrinos encienden la vela
+23 Familia con la vela encendida
+24 Foto grupal en el altar
+25-28 Familia posa en el jardín de la iglesia
+29-30 Madre y padre con la beba
+31-37 Familia con la beba al aire libre
+
+#nc-sunset | Sunset Rafaela
+T Sunset Rafaela: fotos del evento en la Ciclovía
+D Fotos del Sunset en la Ciclovía de Rafaela, 2025: el armado, la feria, la radio en vivo de NC Producciones y la noche con DJ.
+1 Dos hombres llegan con bolsas para el armado
+2 Dos mujeres sonríen detrás de una letra gigante
+3 Equipo arma el gacebo de NC Producciones
+4 Dos hombres caminan hacia la feria
+5 Equipo carga una estructura en el predio
+6 Hombre y mujer cuelgan guirnaldas en el gacebo
+7 Joven con piluso acomoda equipos
+8 Dos mujeres posan en la feria
+9 DJ toca frente a una pantalla roja
+10 Tres amigas a contraluz con el atardecer
+11 Conductores de radio en vivo con auriculares
+12 Gacebo y letras NC al atardecer
+13 Programa en vivo visto desde la cámara
+14 Pantalla de Minuto Rafaela al anochecer
+15 Personaje del Grinch con traje de Navidad
+16 Feria a lo lejos al atardecer
+17 Mesas y puestos de feria al anochecer
+18 Food truck iluminado de noche
+19 Puestos de feria con luces
+20 Público sentado frente a los food trucks
+21 DJ toca de noche
+22 Público compra en un puesto de comida
+23 Mano que recibe una porción de papas
+24 Conductores conversan en la radio en vivo
+25 Dos operadores sonríen detrás de la consola
+26 Conductor entrevista a un invitado
+27 Mesa de radio con conductores e invitado
+28 Tres conductores al aire con micrófonos
+29 Conductores con auriculares en la transmisión
+30 Mesa de radio con computadora y consola
+31 Operador con gorra azul sonríe
+32 Conductores entrevistan a dos invitados
+33 Equipo completo posa con las letras NC
+
+#ada-lovelace-day-1 | Ada Lovelace Day, UNRaf
+X
+T Ada Lovelace Day 2025 en la UNRaf, Rafaela
+D Fotos del Ada Lovelace Day en la Universidad Nacional de Rafaela, 2025: chicas que experimentan con ciencia y tecnología.
+1-3 Alumnas reciben sus materiales
+4 Libretas y lápices del Ada Lovelace Day
+5-11 Alumnas participan en la charla
+12 Manos arman un robot de papel verde
+13-14 Alumnas trabajan en grupo
+15 Robot de papel verde junto a un vaso medidor
+16-19 Alumnas durante el taller
+20 Dos docentes explican la actividad
+21-31 Alumnas trabajan con botellas y libretas
+32 Manos escriben sobre una botella plástica
+33-35 Alumnas preparan muestras de tierra
+36 Botellas con tierra marcadas con letras A y B
+37 Detalle de la remera del Ada Lovelace Day
+38 Alumna toma notas
+39 Libreta con apuntes del experimento
+40-43 Alumnas hacen un experimento con agua y tierra
+44 Mano que echa gotas sobre una muestra de tierra
+45 Detalle de la remera, primer plano
+46-50 Alumnas observan muestras
+51 Muestra de tierra en una placa, primer plano
+52 Dos robots de papel sobre la mesa
+53 Docente y alumnas miran una muestra
+54-57 Alumnas caminan por el campus
+58-60 Alumnas exploran el campo con un guía
+61-63 Árboles en miniatura iluminados con una linterna
+64-66 Alumnas miden sombras con árboles en miniatura
+67-69 Alumnas levantan las manos en el aula
+
+#todos-por-nirvana | Jornada solidaria
+P
+T Todos por Nirvana: jornada solidaria en Rafaela
+D Fotos de la jornada solidaria Todos por Nirvana en Rafaela, 2025: feria, danza, música en vivo y vecinos en la calle.
+1 !Dos nenas en la jornada solidaria
+2 !Familia posa en la feria
+3 !Dos nenas comen en la feria
+4 Feria en la calle con puestos
+5 Hombre habla al micrófono
+6 Vecinos recorren los puestos
+7 Pareja baila en la calle
+8 Mujer baila y sonríe
+9 Parejas bailan salsa en la calle
+10 Puestos sobre la calle adoquinada
+11 !Tres chicos posan en la feria
+12 Grupo de baile en la calle
+13 Bailarines con remeras negras y rosas
+14 Parejas bailan juntas
+15 Mujer filma con el celular
+16 Feria llena de vecinos
+17 Público entre los puestos
+18 Ronda de folclore con polleras rosas
+19 Bailarina de folclore con anteojos
+20 Polleras rosas en pleno giro
+21 Bailarina con un pañuelo en la cabeza
+22 Pareja de folclore con pañuelos
+23 Dos bailarinas de folclore
+24 Bailarinas con los pañuelos en alto
+25 Manos que se pasan dinero en la feria
+26 Mujer conversa sentada
+27 Baterista toca en la calle
+28 !Cantante con guitarra y bajista joven
+29 Banda en vivo en la calle
+30 !Nena con una remera en la jornada
+31 !Nenas pintan en un atril
+32 !Grupo de baile infantil
+33 !Nenas bailan en la calle
+34 !Grupo de danza urbana
+35 !Chicos posan en la feria
+36 Dos cantantes con micrófono
+37 !Chicos posan junto a un puesto
+38 Parejas bailan frente al público
+39 Bailarines sonríen
+40 Baile en ronda
+41 Presentadora y hombre al micrófono
+42 Presentadora se inclina y sonríe
+43 Pareja baila de noche con luz violeta
+44-45 Parejas bailan de noche
+46 !Nena con su familia en la feria
+47 !Nena saluda a unas mujeres
+48 !Nena con bufanda sonríe
+
+#wing-chun | Clase de Wing Chun
+T Wing Chun: clase de defensa personal en la UNRaf
+D Fotos de una clase de Wing Chun en la Universidad Nacional de Rafaela, 2025: técnica, golpes a los focos y trabajo en pareja.
+1 Instructor habla frente al grupo
+2 !Alumnas practican golpes en fila
+3 Mujer golpea un foco que sostiene un instructor
+4 !Dos nenas practican una defensa
+5 !Dos nenas practican una toma en el piso
+6 Mujer golpea un foco rojo
+7 Mujer sonríe junto a los instructores
+8 Dos mujeres practican con el foco rojo
+
+#dia-de-la-limonada | Día de la Limonada, UNRaf
+X
+T Día de la Limonada 2024 en la UNRaf, Rafaela
+D Fotos del Día de la Limonada en la Universidad Nacional de Rafaela, 2024: puestos, carteles y limonadas hechas por estudiantes.
+1 Equipo organizador posa en el hall
+2-3 Vasos de limonada con pomelo
+4 Mano que escribe en un vaso
+5 Estudiantes posan en su puesto de limonada
+6 Limonada servida en vasos con naranja
+7 Estudiantes preparan su puesto
+8 Limonada con menta y cartel Barato
+9 Vasos con hielo y naranja
+10 Estudiantes posan con sus carteles
+11 Vasos decorados con rodajas de naranja
+12 Cartel Jugo natural refrescante y saludable
+13-14 Vasos de limonada decorados
+15 Estudiante elige hierbas y frutas
+16 Estudiantes trabajan en el hall
+17 Manos cortan menta con tijera
+18 Cuatro organizadores posan
+19 Cartel de precios con globos
+20-21 Vista general de los puestos
+22-24 Estudiantes decoran vasos y carteles
+25 Dos organizadores junto a las frutas
+26 Cartel Limonada dulce como marido recién perdonado
+27 Estudiante con globos en la cabeza
+28-35 Charla de apertura en el aula
+
+#hackathon-unraf | Hackathon, UNRaf
+T Hackathon 2025 en la UNRaf, Rafaela
+D Fotos del Hackathon 2025 en la Universidad Nacional de Rafaela: equipos que trabajan, presentan ideas y reciben devoluciones.
+1 Cuatro mujeres trabajan con una computadora
+2 Hombre expone frente a la pantalla
+3 Joven de brazos cruzados escucha la charla
+4 Mujer presenta frente a la pantalla de la UNRaf
+5 Participantes escuchan con sus computadoras
+6 Dos mujeres revisan bocetos de una app
+7 Joven dibuja pantallas en papel
+8 Equipo escucha una consigna
+9 Tres jóvenes trabajan con notebooks junto a la ventana
+10 Participantes conversan de pie
+11 Grupo reunido en el hall
+12 Jurado escucha una presentación
+13 Tres personas presentan el Hackathon
+14 Jurado atento, visto de costado
+15 Tres mujeres presentan su proyecto
+16 Jurado conversa entre presentaciones
+17 Tres jóvenes presentan con la pantalla de Hackathon 2025
+18 Tres hombres del jurado escuchan
+19 Equipo de tres jóvenes expone su idea
+20 Participantes y jurado en el aula
+
+#cumpleanos | Cumpleaños
+X
+T Cumpleaños: fotografía de eventos familiares
+D Fotos de un cumpleaños en un salón de juegos, 2024: torta, amigos, arcade y pool. Fotografía de eventos familiares.
+1 Cumpleañera con una nena en brazos junto a la torta
+2-3 Cumpleañera frente a la torta
+4 Cupcakes azules con estrellas
+5-6 Invitados en las máquinas de juegos
+7 Hombre juega al pool
+8 Nena juega al tejo de aire
+9 Máquinas de carreras
+10 Hombre y mujer en un juego de carreras
+11 Hombre y mujer posan en el salón
+12-13 Amigos frente a las máquinas de peluches
+14 Amigos sentados en la mesa
+15-16 Amigos en los juegos arcade
+17 Hombre juega al pool
+18 Mujer baila en el salón
+19-20 Personas juegan al pool
+21 Mujer juega al tejo de aire
+22 Mujer juega al pool
+23-26 Cumpleañera con familia y amigos junto a la torta
+27 Torre de cupcakes azules
+28-33 Amigos se divierten en el salón de juegos
+34-36 Cumpleañera y amigos soplan las velas
+37 Souvenirs azules con el número 15
+38 Salón de juegos con luz violeta
+39 Frasco con golosinas de recuerdo
+40 Mesa de tejo de aire
+41-42 Cumpleañera con su familia
+43 Torta azul con estrellas
+
+#herbario-sonoro | Herbario Sonoro
+T Herbario Sonoro en Faber Libros, Rafaela
+D Fotos de Herbario Sonoro en Faber Libros, Rafaela, 2024: plantas que suenan entre libros, público curioso y luz cálida.
+1 !Público en la vereda de la librería al atardecer
+2 Hombre y mujer miran las plantas en la librería
+3 Dos visitantes tocan las plantas y sonríen
+4 Mujer mira libros en oferta
+5 Mano que toca una planta conectada a equipos de sonido
+6 Hombre toma notas en una mesa
+7 Público alrededor de las plantas
+8 Mano que toca un pasto, primer plano
+9 Hombre lee junto a una estantería
+10 !Nene estira la mano hacia las plantas
+11 Hombre de espaldas frente a los libros y las plantas
+12 !Familia entre pilas de libros
+13 Dos mujeres conversan junto a las plantas
+
+#caminata-solidaria | Caminata solidaria
+T Caminata Solidaria 2026: fotos en Rafaela
+D Fotos de la Caminata Solidaria en Rafaela, 2026: vecinos, mate, lapachos en flor y las calles de la ciudad.
+1 Dos organizadoras hablan con micrófono en la largada
+2 Largada con el arco inflable naranja
+3 Hombre da la bienvenida con un micrófono
+4 Mujer de gorra sonríe con su cámara colgada
+5 Caminantes pasan frente a una vidriera
+6 Mujer pelirroja sonríe con un mate
+7 Grupo camina por una avenida arbolada
+8 Columna de caminantes entre los árboles
+9 Caminantes junto a lapachos rosados
+10 Caminantes en una avenida con cielo azul
+11 Vecinos caminan bajo un lapacho en flor
+12 Caminantes de espaldas entre palmeras
+13 Caminantes vistos de cerca, de espaldas
+14 Larga fila de caminantes al sol
+15 Mujeres con gorra caminan juntas
+16 Vecinas avanzan por la calle
+17 Dos mujeres caminan y conversan
+18 !Caminantes con camisetas de fútbol
+19 Mujer con gorra saluda mientras camina
+20 Grupo de jóvenes camina junto
+21 Amigos caminan por la avenida
+22 Caminantes entre palmeras y lapachos
+23 Organizadora con una cámara colgada
+24 Grupo descansa entre los árboles
+25 Caminantes frente a una construcción de ladrillo
+26 Lapacho rosado en flor contra el cielo
+27 Caminantes a contraluz
+28 Mujeres de anteojos de sol caminan juntas
+29 Caminantes con remeras de 10K Rafaela
+30 Caminantes vistos de cerca
+31 Fila de caminantes en una curva
+32 !Nene corre solo por el camino
+33 !Fila de caminantes junto al campo
+34 Caminantes descansan sentados en el pasto
+35 Ronda en el parque
+36 Dos mujeres con gorra descansan en el pasto
+37 Pareja posa en el parque
+38 Caminantes se ríen durante el descanso
+39 Hombre habla al grupo con remera de 10K Rafaela
+40 Fila de caminantes junto a la ruta
+41 Caminantes cruzan frente a un edificio vidriado
+
+#taller-stem-1 | Taller STEM, UNRaf
+X
+T Taller STEM en la UNRaf, Rafaela: registro fotográfico
+D Registro fotográfico del primer Taller STEM en la Universidad Nacional de Rafaela, 2023: impresión 3D, diseño y trabajo en equipo.
+1 Grupo posa frente al logo de la UNRaf
+2 Notebook con una videollamada
+3 Taller en el laboratorio
+4 Mujeres trabajan con notebooks
+5 Alumnas trabajan con notebooks en el aula
+6 Alumnas miran un diseño en la pantalla
+7 Docente acompaña a dos alumnas en la computadora
+8 Pantalla con el taller de Impresión 3D UNRaf
+9 Llaveros impresos en 3D con el símbolo de la UNRaf
+10 Dos alumnas toman notas y miran la pantalla
+11 Alumnas atentas frente a una notebook
+12 Mano que señala un modelo 3D en la pantalla
+13 Alumnas y docente siguen una explicación
+
+#bautismo-julian | Bautismo
+X
+T Bautismo de Julián: fotografía de bautismos
+D Fotos del bautismo de Julián, 2026: la ceremonia en la iglesia, el agua, la familia y los retratos al aire libre.
+1-2 Mamá y papá con el bebé dormido en la iglesia
+3-4 Bebé dormido en brazos
+5 Sacerdote habla al micrófono
+6 Familia de pie durante la ceremonia
+7 Ceremonia vista desde los bancos
+8 Bebé despierto en brazos de su mamá
+9-11 Familia sentada en la ceremonia
+12 Sacerdote toca el pecho del bebé
+13-16 Sacerdote bautiza al bebé con agua
+17 Sacerdote seca la cabeza del bebé
+18-30 Familia y amigos posan con el bebé en el altar
+31 Dos bebés en brazos
+32 Familia posa en el altar
+33-35 Mamá sonríe con el bebé al aire libre
+36-38 Papá con el bebé en brazos
+39-41 Bebé se ríe mientras lo cambian
+42 Chica sostiene al bebé en el jardín
+43 Foto grupal en la puerta de la iglesia
+
+#ada-lovelace-day | Ada Lovelace Day, UNRaf
+X
+T Ada Lovelace Day 2024 en la UNRaf, Rafaela
+D Fotos del Ada Lovelace Day en la Universidad Nacional de Rafaela, 2024: chicas que experimentan con ciencia y tecnología.
+1 Foto grupal frente al logo de la UNRaf
+2 Alumnas se ríen mientras escriben
+3 Manos revuelven un vaso con agua y aceite
+4-6 Alumnas levantan las manos en el aula
+7 Docente mira hacia la pantalla
+8 Vaso con burbujas visto desde arriba
+9 Alumna sonríe con anteojos
+10 Vaso con agua y aceite, primer plano
+11-14 Alumnas participan en el experimento
+15 Alumna vierte aceite en un vaso
+16 Manos alrededor de un vaso
+17-24 Alumnas escuchan la consigna
+25-29 Alumnas en el hall de la universidad
+
+#ii-jornada-de-restauracion-ecologica-unraf | Restauración ecológica
+T II Jornada de Restauración Ecológica, UNRaf Rafaela
+D Fotos y videos de la II Jornada de Restauración Ecológica de la UNRaf, 2024: plantación de árboles, semillas y trabajo en equipo.
+1 Participantes posan en el campo bajo el cielo azul
+2 Ronda de participantes unida por hilos de lana
+3 Manos que sostienen un hilo violeta
+4 Fotos de árboles con notas de colores en un pizarrón
+5 Perro blanco y marrón descansa en un sillón
+6 Mano que coloca un plantín en la tierra
+7 Manos que plantan un árbol
+8 Sobres de semillas sobre una arpillera
+9 Hoja de herbario con dibujos de semillas
+10 Frutos y semillas sobre papel negro
+11 Hombre cava un pozo con una pala
+12 Dos mujeres plantan un árbol
+13 Equipo organizador posa con plantas y semillas
+14 Video: persona trabaja entre los pastos secos
+15 Video: grupo mira un árbol joven antes de plantarlo
+16 Video: manos acomodan tierra alrededor de una estaca
+17 Video: agua que cae sobre un árbol recién plantado
+18 Video: persona ata un árbol a una estaca
+19 !Video: participantes conversan en el campo
+
+#taller-stem-2 | Taller STEM, UNRaf
+X
+T Segundo Taller STEM en la UNRaf, Rafaela
+D Registro fotográfico del segundo Taller STEM en la Universidad Nacional de Rafaela, 2023: programación, circuitos y mucha curiosidad.
+1 Participantes posan frente a la UNRaf
+2 Equipo docente posa frente a la UNRaf
+3 Docentes preparan los materiales del taller
+4 Docente muestra un cable con cocodrilo
+5 Dos docentes miran un dispositivo
+6 Docente explica junto a las computadoras
+7 Banana conectada a una notebook con un piano en pantalla
+8 Manos conectan un cable a papel de aluminio
+9 Alumna programa con bloques en una notebook
+10 Dos alumnas miran la pantalla
+11 Alumna arma un circuito junto a un docente
+12 Tres alumnas trabajan en equipo
+13 Dos alumnas junto a una impresora 3D
+14 Alumnas concentradas en su proyecto
+15 Dos alumnas prueban un juego en la computadora
+16 Docente ayuda a dos alumnas
+17 Docente y alumna trabajan con cables
+18 Docente explica un circuito a un grupo
+19 Alumnas y docente conectan cables
+20 Collage con cuatro docentes del taller
+21 Collage con participantes del taller
+
+#gansos-en-el-planetario | Fotografía de naturaleza
+T Gansos en el Planetario: fotografía de naturaleza
+D Fotos de una pareja de gansos en el lago del Planetario, 2025: plumas, picos naranjas y reflejos en el agua azul.
+1 Dos gansos juntos en el agua
+2 Reflejo de dos gansos en el agua
+3 Dos gansos se tocan los picos
+4 Ganso gris de pico naranja, primer plano
+5 Ganso blanco mira a cámara, primer plano
+6 Pareja de gansos reflejada en el lago
+7 Reflejo invertido de dos gansos en el agua
+
+#recorriendo-bsas | Buenos Aires
+T Recorriendo Buenos Aires: fotografía de viaje
+D Fotos de un recorrido por Buenos Aires, 2025: librerías, museos, fachadas, comida, parques y músicos en la calle.
+1 Balcones antiguos con flores rosas
+2 Gente en movimiento en una librería
+3 Mujer con gorra lee entre estanterías
+4 Plato de comida con el neón Buenas Arepas
+5 Café helado y tostado en una barra
+6 Mate y picnic sobre una manta de colores
+7 Escultura de mármol en una sala roja
+8 Edificio antiguo con reloj
+9 Busto de estilo egipcio con luz de museo
+10 Avión entre las nubes
+11 Escultura metálica con forma de flor
+12 Edificio antiguo en una esquina arbolada
+13 Edificio con balcones llenos de plantas
+14 Escultura de Mafalda
+15 Escudo de Boca Juniors sobre un mural
+16 Avenida con palmeras y torres
+17 Parque con lago y puente rojo
+18 Músico toca la guitarra en la calle
+
+#presentacion-indumentaria-video | Atlético de Rafaela femenino
+T Atlético de Rafaela femenino: video de indumentaria
+D Video de presentación de la indumentaria del equipo femenino de Atlético de Rafaela, 2026. Producción audiovisual deportiva.
+1 Video: jugadora con la camiseta y el short negros
+
+#10-anos-unraf-video-institucional | Video institucional
+T 10 años de la UNRaf: video institucional en Rafaela
+D Video institucional por los 10 años de la Universidad Nacional de Rafaela, 2025. Realización audiovisual de Marianela Farias.
+1 Video: hombre con casco camina entre paneles solares
+
+#smalltown-boy-produccion-audiovisual | Micro monólogos UAIFAI
+T Smalltown boy: producción audiovisual para teatro
+D Producción audiovisual en blanco y negro para la obra Smalltown boy, en el festival de micro monólogos UAIFAI, 2026.
+1 Video en blanco y negro: dos personas se abrazan
+2 Video en blanco y negro: joven mira a cámara
+3 Video en blanco y negro: joven de pie contra una pared
+4 Video en blanco y negro: joven con una valija
+
+#joker-x-las-tipas-video | Video de evento
+T Joker x Las Tipas: video del evento
+D Video del evento Joker en Las Tipas, 2024, para Minuto Rafaela. Realización audiovisual de Marianela Farias.
+1 Video: público en el hall durante el evento
+
+#harlem-festival-video-resumen | Video resumen
+T Harlem Festival 2025: video resumen y fotos
+D Video resumen y fotos del Harlem Festival en Santa Fe, 2025: atardecer, público, luces y artistas sobre el escenario.
+1 Público con los brazos en alto y el neón Harlem
+2 Público llega al festival frente al escenario
+3 Público de espaldas al atardecer
+4 Neón Harlem entre luces verdes
+5 Video: cantante de pelo rojo en el escenario
+
+#noche-de-las-universidades-video | Video de evento
+T La Noche de las Universidades: video en la UNRaf
+D Video de La Noche de las Universidades en la Universidad Nacional de Rafaela, 2024: música en vivo y vida universitaria.
+1 Video: dúo con guitarra toca en vivo en la UNRaf
+
+#vidon-bar | Video gastronómico
+T Vidon Bar: video gastronómico para redes
+D Video para las redes de Vidon Bar, 2025: comida, detalles y ambiente. Contenido audiovisual de Marianela Farias.
+1 Video: sándwich de bondiola con papas fritas
+
+#eventos-nc-producciones-video-resumen | Videos de eventos
+T Eventos de NC Producciones: videos resumen
+D Videos resumen de eventos de NC Producciones y Minuto Rafaela, 2025: recitales, estrenos de cine, ferias y fiestas.
+1 Video: público frente a un escenario azul de noche
+2 Video: baldes de pochoclos de Moana 2
+3 Video: público en el hall del cine
+4 Video: público con los brazos en alto y luces naranjas
+5 Video: DJ toca en el Sunset Rafaela
+6 !Video: chicos arman juegos en el piso
+7 Video: pochoclos con una tarjeta de NC Producciones
+8 Video: show en vivo con el teatro lleno
+9 Video: cantante de pelo rojo en el escenario
+10 !Video: chicos sonríen en el evento
+11 Video: guitarrista visto en la pantalla de un celular
+12 Video: vista aérea nocturna de un evento
+
+#entrevistas-nc-video-resumen | Videos de entrevistas
+T Entrevistas de NC Producciones: videos para redes
+D Clips de entrevistas de radio para NC Producciones y LOS40 Rafaela, 2025. Edición con subtítulos para redes.
+1 Video: hombre de camisa a cuadros habla en la radio
+2 Video: entrevista entre una mujer y un conductor
+3 Video: entrevista en el estudio de LOS40 Rafaela
+4 Video: hombre con gorra y anteojos al micrófono
+5 Video: hombre con auriculares al micrófono
+6 Video: conductor entrevista a una mujer
+7 Video: entrevista a distancia con tres personas
+8 Video: cartel Busco novia durante una entrevista
+9 Video: hombre con auriculares habla en la radio
+10 Video: hombre con buzo lila habla a cámara
+
+#atletico-de-rafaela-femenino-reels | Reels deportivos
+T Atlético de Rafaela femenino: reels de fútbol
+D Reels del equipo femenino de Atlético de Rafaela, 2026: jugadoras, cancha y vestuario. Contenido deportivo para redes.
+1 Video: jugadoras conversan sentadas al aire libre
+2 Video: cancha y tribunas de Atlético de Rafaela
+
+#rrtt-impulsa-video | Video resumen
+T RRTT Impulsa: video resumen del evento
+D Video resumen del evento RRTT Impulsa, 2024: charlas, dinámicas y participantes. Realización de Marianela Farias.
+1 Video: participantes hacen una dinámica con hojas de papel
+
+#trazo-contenido | Contenido para marca
+T Trazo: contenido para redes
+D Fotos y videos para las redes de Trazo, 2025: el evento, los espacios y los detalles de la marca.
+1 Público en la puerta del evento de Trazo
+2 Video: cortinas de tela clara colgadas
+3 Video: mueble de cocina oscuro con electrodomésticos
+4 Lapicera y papel con el logo de Trazo
+
+#presentacion-jardin-a-williner-video | Video de presentación
+T Jardín A. Williner: video de presentación
+D Video de presentación del Jardín A. Williner, 2025. Realización audiovisual de Marianela Farias.
+1 Video: mujer de rulos sonríe iluminada de amarillo
+
+#colonia-artistica-de-verano-contenido | Contenido para redes
+X
+T Colonia artística de verano: contenido para redes
+D Fotos y videos para difundir una colonia artística de verano, 2025: pintura, danza, lectura y música.
+1 Nena pinta con acuarelas
+2 Clase de expresión corporal
+3 Nena lee un libro
+4 Nenas tocan el violín y la guitarra
+5 Video: nena toca el violín
+6 Video: mujer habla a cámara
+7 Video: joven escribe en un pizarrón
+8 Video: nenas bailan en la clase
+9 Video: mano que pinta con colores
+
+#navidad-en-faber-contenido | Contenido para redes
+X
+T Navidad en Faber Libros: contenido para redes
+D Fotos y videos de la campaña de Navidad de Faber Libros, Rafaela, 2024: libros, juguetes y arbolito.
+1 Nenas leen y juegan entre libros
+2 Video: libros y logo Navidad en Faber
+3 Video: nenas recorren la librería con bolsas
+4 Video: nenas leen en la librería
+5 Video: arbolito de Navidad y castillo de juguete
+6 Nenas con bolsas en la puerta de la librería
+
+#entre-sombras-y-secretos-cortometraje | Cortometraje
+T Entre sombras y secretos: cortometraje
+D Cortometraje de 2023. En los años 90, Aldo tiene sentimientos por Emilio, su empleador, y quiere sacar a la esposa del medio.
+1 Video: hombre con barba toma de un vaso
+
+#no-me-hagas-quedar-mal-cortometraje | Cortometraje
+T No me hagas quedar mal: cortometraje
+D Un cortometraje de 2023 sobre la espera y una cita fallida. Realización audiovisual de Marianela Farias.
+1 Video: mozo con delantal habla con un cliente
+
+#musica-entre-libros-documental-transmedia | Documental transmedia
+T Música entre Libros: documental transmedia en Rafaela
+D Proyecto transmedia de 2024 sobre Música entre Libros, el ciclo musical de Faber Libros en Rafaela: documental, cuento y fotolibro.
+1 Portada con el logo Música entre Libros
+2 Índice del proyecto con foto en blanco y negro
+3 Página editorial: Cuando se trascienden los límites
+4 Página editorial con foto de músicos entre libros
+5 Presentación del proyecto transmedia
+6 Equipo del proyecto con sus retratos
+7 Documental, capítulo 1: la identidad de Música entre Libros
+8 Documental, capítulo 2: relacionando música y libros
+9 Cuento El origen de Música entre Libros
+10 Live Sessions grabadas en la librería
+11 Fotolibro con retratos del público en blanco y negro
+12 Música inédita: lista de canciones del ciclo
+
+#fuga-hacia-la-perfeccion-presentacion-de-personaje | Presentación de personaje
+T Fuga hacia la perfección: corto sobre una violinista
+D Presentación de personaje, 2023: una violinista busca la perfección en su fuga, entre la confusión y la obsesión.
+1 Video: mujer en penumbras reflejada en un espejo
+
+#verano-videominuto | Videominuto
+T Verano: videominuto
+D Verano, un videominuto de 2023. Realización audiovisual de Marianela Farias, en Rafaela.
+1 Video: mujer de pelo recogido mira a cámara
+
+#el-sodero-guion-de-cortometraje | Guion de cortometraje
+T El sodero: guion de cortometraje
+D Guion del cortometraje El sodero, 2023: storyline, sinopsis, personajes, locaciones, escaleta y escenas completas.
+1 Portada del guion El sodero
+2 Storyline y sinopsis de El sodero
+3 Descripción de personajes del guion
+4 Personaje, conflicto y locaciones
+5 Locaciones y escaleta del guion
+6-12 Página del guion con diálogos
+13 Última página del guion
+
+#universidad-nacional-de-rafaela | Diseño para redes
+T Universidad Nacional de Rafaela: diseño gráfico
+D Diseño gráfico para las redes de la Universidad Nacional de Rafaela, 2025: posgrados, diplomaturas, eventos y campañas.
+1 Placa de la Maestría en Tecnología e Innovación Alimentaria
+2 Placa de la Especialización en Robótica e Inteligencia Artificial
+3 Placa de la Maestría en Educación y Tecnologías Digitales
+4 Placa de la Maestría en Administración de Empresas
+5 Placa de la Diplomatura en Tecnologías y Comunicación para la Administración
+6 Placa de la Diplomatura en Reparación de dispositivos móviles y computadoras
+7 Placa de la Diplomatura en Entrenamiento de la Fuerza
+8 Placa de la Diplomatura en Gestión de las personas en la era digital
+9 Tarjeta de Navidad y Año Nuevo en español
+10 Tarjeta de Navidad y Año Nuevo en inglés
+11 Tarjeta de Navidad y Año Nuevo en alemán
+12 Placa Tus ideas van tomando color, Experiencia UNRaf
+13 Placa de la charla para familias, Experiencia UNRaf
+14 Placa con información de la charla para familias
+15 Placa Faltan 2 días, Experiencia UNRaf
+16 Placa Falta 1 día, Experiencia UNRaf
+17 Placa Es hoy, Experiencia UNRaf
+18 Agenda del Mes de las y los estudiantes
+19 Placa de XP Experiencia UNRaf, 11 de septiembre
+20 Placa de Bienestar en el Campus, 15 de septiembre
+21 Placa de la UNReFest, 19 de septiembre
+22 Placa de los Jueves Culturales, 25 de septiembre
+23 Placa de la Jornada Deportiva, 1 de octubre
+24 Placa de invitación al Mes del Trabajo
+25 Placa de la presentación de un libro sobre trabajadores y sindicatos
+26 Placa de la celebración del Día del Graduado
+27 Placa del taller Competencias laborales
+28 Placa de la charla Comunicación eficaz y liderazgo
+29 Placa de la charla Prevención laboral
+30 Placa del taller Hoja de ruta laboral
+31 Placa de la 2ª Feria de Empleos
+32 Placa del seminario La enseñanza de la historia en el siglo XXI
+33 Placa de la charla Uso de LinkedIn y perfil profesional
+34 Placa de los cursos de la Escuela de Verano
+35 Placa del curso Habilidades blandas para el liderazgo eficaz
+36 Placa del curso Gestión de proyectos
+37 Placa del curso IA y PyMEs, automatización con N8N
+38 Placa del curso IA para tu futuro profesional
+39 Placa de la convocatoria de Publicaciones 2025
+40 Placa de la convocatoria Cuadernos de Cátedra
+41 Placa de becas de investigación para el Observatorio Pymex
+42 Placa de becas de investigación para estudiantes
+43 Placa de proyectos de investigación ODS estratégicos
+44 Placa de casilleros gratuitos
+45 Placa del voluntariado de Gaming West
+46 Placa del voluntariado en la Expo Rural 2025
+47 Placa de la jornada deportiva en el campus
+48 Placa del voluntariado Restauración del Arcade UNRaf
+49 Placa del conversatorio Ciencia en acción
+50 Placa con datos de investigación y transferencia en la UNRaf
+51 Placa sobre el CIT Rafaela en una revista científica
+52 Placa del voluntariado Campustaje
+53 Placa del 10º Simposio Argentino de Jóvenes Investigadores en Bioinformática
+54 Placa del taller de videojuegos para adolescentes mujeres
+55 Placa del taller de escritura creativa
+56 Placa del taller de fotografía deportiva
+57 Placa del taller Más años, más vida
+58 Placa de la Maratón de archivo en el Repositorio
+59 Placa de la presentación de un libro sobre inclusión financiera
+60 Placa sobre la aprobación del primer Doctorado de la UNRaf
+61 Placa El valor de graduarse en la UNRaf
+62 Placa del 11º aniversario de la UNRaf
+63 Placa El MBA UNRaf se consolida
+
+#la-scarpetta | Marca gráfica
+T La Scarpetta: marca gráfica para restaurante italiano
+D Marca gráfica para La Scarpetta, un restaurante italiano, 2023. Imagotipo, ícono, colores y aplicaciones en la vajilla.
+1 Imagotipo rojo de La Scarpetta
+2 Imagotipo blanco de La Scarpetta sobre rojo
+3 Ícono de La Scarpetta sobre rojo
+4 Plato con el ícono de la marca y pastas
+5 Plato con el logo de La Scarpetta
+6 Plato con el ícono de la marca y lasaña
+7 Color principal de la marca, rojo CB0606
+8 Color principal de la marca, rosa F7E9E9
+9 Color complementario de la marca, verde 118E2E
+
+#faber-libros | Diseño para redes
+T Faber Libros: diseño para redes de una librería
+D Placas para las redes de Faber Libros, librería de Rafaela, 2025: recomendados, promociones, efemérides y eventos.
+1 Placa Este es tu tablero de Pinterest
+2 Placa Tu próximo libro te espera en Faber Libros
+3 Placa Fantasía épica y mundos mágicos
+4 Placa del libro Graceling, La asesina y el príncipe
+5 Placa del libro Graceling, El último monstruo
+6 Placa del libro Asesino de brujas, Los hijos del rey
+7 Placa del libro Chicas de muerte y de furia
+8 Placa del libro Hechizos para olvidar
+9 Placa del libro Un duelo con el lord de los vampiros
+10 Placa del libro Alma de bruja
+11 Placa del libro Un reino entretejido
+12 Placa del libro Lobizona
+13 Placa del Día del Libro con Cervantes y Shakespeare
+14 Placa del Día del Libro sobre Sant Jordi
+15 Placa Regalá momentos de lectura
+16 Placa de Herbario Sonoro
+17 Placa con los horarios de enero y febrero
+18 Placa de la autora del mes, María Dueñas
+19 Placa de preventa de Yo soy el viento, de Florencia Bonelli
+20 Placa del libro Verdurísima, de Paulina Cocina
+21 Placa del libro La vuelta al fútbol en 80 historias
+22 Placa de talleres infantiles
+23 Placa de ¿Quién coño soy?, micro café y libros
+24 !Placa Navidad en Faber
+25 Placa Casa de muñecas, ideas para Navidad
+26 Placa Miércoles de 2x1 en tortas
+27 Placa del 14 de febrero con el libro Bastarda
+28 Placa del 14 de febrero con La boca roja del Riachuelo
+29 Placa 35% off en libros de V&R
+
+#crea-medio-de-comunicacion | Medio digital
+T CREA: medio de comunicación sobre cultura rafaelina
+D CREA, un medio digital sobre la cultura de Rafaela, 2024: dirección, identidad, sitio web y redes sociales.
+1 Logo de CREA y equipo del proyecto
+2 Secciones del sitio de CREA en computadora y celular
+3 Sitio web e Instagram de CREA
+4 Entrevistas y agenda cultural en el sitio de CREA
+5 Secciones de CREA: arte, eventos, entrevistas y agenda
+6 Notas publicadas en CREA
+7 Patrón con el nombre CREA
+
+#festival-de-cine-frances | Diseño editorial
+T Festival de Cine Francés: diseño editorial
+D Diseño editorial para un Festival de Cine Francés, 2022: afiche y páginas en azul, rojo y verde agua.
+1 Afiche del Festival de Cine Francés
+2 Página Cine francés en la ciudad
+3 Página sobre La regla del juego, de Jean Renoir
+
+#meridah | Marca gráfica
+T Méridah: marca gráfica para carteras
+D Marca gráfica para Méridah, una marca de carteras, 2024: logo, colores, tipografías, tienda online e Instagram.
+1 Tienda online de Méridah en una computadora
+2 Logo de Méridah
+3 Instagram de Méridah en un celular
+4 Historia, tipografías y colores de Méridah
+5 Cuatro carteras con el logo de Méridah
+
+#lalopa | Identidad de marca
+T LALOPA!: identidad de marca de ropa infantil
+D Identidad de marca para LALOPA!, indumentaria infantil, 2022: isotipo, tipografías, colores, patrón y papelería.
+1 Texto sobre el concepto de la marca
+2 Isotipo y logo de LALOPA! en varios tamaños
+3 Tipografías y paleta de colores
+4 Patrón de caritas en violeta y gris
+5 Etiquetas de LALOPA!
+6 Hoja membretada violeta de LALOPA!
+
+#lala | Contenido para marca
+T LALA Accesorios: contenido para redes
+D Contenido para LALA, un emprendimiento de accesorios de Rafaela, 2023: placa de marca y diseño del feed de Instagram.
+1 Collar con perla y logo de LALA sobre papel verde
+2 Feed de Instagram de LALA Accesorios
+
+#citta-di-pompei | Brochure turístico
+T Città di Pompei: diseño de brochure turístico
+D Diseño de un brochure turístico sobre Pompeya, en italiano, 2023: historia, paseos, restaurantes y hoteles.
+1 Exterior del brochure Città di Pompei
+2 Interior del brochure con paseos, restaurantes y hoteles

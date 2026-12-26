@@ -4,6 +4,9 @@
   "main": "src/videos.js",
   "workers_dev": true,
   "compatibility_date": "2026-12-01",
+  "build": {
+    "command": "node herramientas/paginas.mjs"
+  },
   "assets": {
     "directory": "./public",
     "binding": "ASSETS",

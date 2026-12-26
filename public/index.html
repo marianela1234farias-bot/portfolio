@@ -47,6 +47,7 @@ a.af:hover{rotate:0deg;scale:1.03;z-index:2}
 #abre{display:flex;justify-content:space-between;align-items:center;width:100%;min-height:52px;padding:0 16px;font-weight:700;font-size:18px;text-align:left}#abre svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:3;transition:rotate .2s}#abre[aria-expanded=true] svg{rotate:180deg}
 #juntos a{display:block;padding:11px 16px;border-top:1px solid #0003;text-decoration:none;line-height:1.3}#juntos b,#juntos span{display:block}#juntos span{font-size:15px;white-space:nowrap}#flota a:hover{background:#111;color:#fff}#flota :focus-visible{outline-color:#111;outline-offset:-4px}
 @media(max-width:699px){#flota{right:12px;bottom:64px}}
+#flota:not(:has([aria-expanded=true])){width:200px}#abre{min-height:44px;padding:0 14px;font-size:16px}#abre svg{width:15px;height:15px}#contacto h2{font-size:clamp(32px,5cqw,60px)!important}
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}@supports(animation-timeline:view()){.af{animation:pega linear both;animation-timeline:view();animation-range:entry 0% entry 45%}@keyframes pega{from{translate:0 -20px;rotate:4deg;scale:1.05}}}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 /* galería de un trabajo */
@@ -162,7 +163,7 @@ const D=[
 ["maira-00","Maira|Sánchez","2026","maira-sanchez-fotografia",1,"ve",0],
 ["liga-1","Liga Uni-|versitaria","Fútbol, 2024","liga-universitaria-fotografia-deportiva",4,"cr",0],
 ["liga-2","Liga Uni-|versitaria","Fútbol, 2024","liga-universitaria-fotografia-deportiva-1",1,"ve",0],
-["los-angeles-blanco-boxeo","Los Ángeles|Blanco","2026","los-angeles-blanco-boxeo-fotografia",4,"nb",1,"50% 50%"],
+["los-angeles-blanco-2","Los Ángeles|Blanco","2026","los-angeles-blanco-boxeo-fotografia",4,"nb",1,"50% 50%"],
 ["nicolas-15","Nicolás|Blanco","2026","nicolas-blanco-fotografia",4,"rj",0,"50% 0%"],
 ["liga-6","Liga Uni-|versitaria","Vóley, 2024","liga-universitaria-fotografia-deportiva-5",1,"na",0],
 ["liga-9","Liga Uni-|versitaria","Fútbol, 2024","liga-universitaria-fotografia-deportiva-8",0,"ne",1,"60% 50%"],
@@ -180,23 +181,23 @@ const D=[
 ["mica-03","Mica|Chiaraviglio","2025","recibida-de-mica-chiaraviglio-fotografia",4,"am",0],
 ["pablo-34","Pablo y|Dana","2026","pablo-peralta-y-dana-dominguez-fotografia",3,"bl",0,"40% 50%"]]],
 ["retratos","Retratos","bl",[
-["guillermina-1","Guillermina|Lamy","2026","guillermina-lamy-fotografia",0,"nr",1],
+["duo-3","Dúo Lamy|Sánchez","2026","duo-lamy-sanchez-fotografia-2",4,"ro",1],
 ["paloma-2","Paloma","2025","paloma-fotografia-1",0,"nb",0,"50% 40%"],
-["duo-1","Dúo Lamy|Sánchez","2026","duo-lamy-sanchez-fotografia",0,"ne",0],
+["halloween","Halloween","2024","halloween-fotografia",0,"ne",0],
 ["embarazo","Isabella","2025","isa-ibarra-fotografia",4,"ve",1,"50% 50%"],
 ["angi-protti","Angi|Protti","","angi-protti-fotografia",0,"nb",0,"50% 30%"],
 ["bailarina","Bailarina","2024","bailarina-fotografia",4,"cr",0,"50% 30%"],
 ["guillermina-2","Guillermina|Lamy","2026","guillermina-lamy-fotografia-1",4,"ve",0],
-["halloween","Halloween","2024","halloween-fotografia",0,"ne",0],
+["duo-1","Dúo Lamy|Sánchez","2026","duo-lamy-sanchez-fotografia",0,"ne",0],
 ["pedida-juan-mica-011","Juan y|Mica","2026","pedida-juan-mica-fotografia",0,"nr",1],
 ["paloma-1","Paloma","2025","paloma-fotografia",4,"rj",0,"50% 25%"],
-["tradicion","Día de la|Tradición","2025","dia-de-la-tradicion-fotografia",4,"rj",0,"50% 25%"],
+["tradicion-2","Día de la|Tradición","2025","dia-de-la-tradicion-fotografia",4,"rj",0,"50% 0%"],
 ["duo-2","Dúo Lamy|Sánchez","2026","duo-lamy-sanchez-fotografia-1",1,"cr",1],
 ["paloma-4","4 años|de Paloma","2025","4-anos-de-paloma",1,"na",0,"50% 40%"],
 ["calesita","Calesita","2024","calesita-fotografia",4,"am",0,"50% 25%"],
 ["tutienda","TU Tienda|UNRaf","2026","stock-tu-tienda-unraf-fotografia",4,"cr",0,"60% 50%"],
-["duo-3","Dúo Lamy|Sánchez","2026","duo-lamy-sanchez-fotografia-2",4,"ro",0],
-["paloma-3","Paloma","2025","paloma-fotografia-2",1,"cr",0,"50% 45%"],
+["guillermina-1","Guillermina|Lamy","2026","guillermina-lamy-fotografia",0,"nr",0],
+["paloma-3b","Paloma","2025","paloma-fotografia-2",1,"cr",0,"60% 45%"],
 ["duo-4","Dúo Lamy|Sánchez","2026","duo-lamy-sanchez-fotografia-3",1,"am",0]]],
 ["eventos","Eventos","rj",[
 ["gaming-west-3-028","Gaming|West 3","2025","gaming-west-3-fotografia",1,"ne",1],
@@ -211,12 +212,12 @@ const D=[
 ["bautismo","Bautismo","2026","bautismo-fotografia",4,"bl",0],
 ["nc-sunset-018","Sunset|Rafaela","2025","nc-sunset-fotografia",0,"ne",0],
 ["ada-25","Ada|Lovelace","2025","ada-lovelace-day-fotografia-1",1,"ro",0],
-["todos-por-nirvana-021","Todos por|Nirvana","2025","todos-por-nirvana-fotografia",4,"bl",1,"22% 50%"],
+["todos-por-nirvana-2","Todos por|Nirvana","2025","todos-por-nirvana-fotografia",4,"bl",1,"40% 50%"],
 ["wing-chun-005","Wing|Chun","2025","wing-chun-fotografia",4,"nb",0,"12% 50%"],
 ["limonada-10","Día de la|Limonada","2024","dia-de-la-limonada-fotografia",4,"am",0],
 ["aniversario-de-bodas","Aniversario|de Bodas","2026","aniversario-de-bodas-fotografia",4,"rj",0,"50% 30%"],
 ["hackathon","Hackathon","2025","hackathon-unraf-fotografia",4,"na",0,"80% 50%"],
-["cumple","Cumpleaños","2024","cumpleanos-fotografia",4,"na",0,"50% 30%"],
+["cumple-2","Cumpleaños","2024","cumpleanos-fotografia",4,"na",0,"50% 45%"],
 ["herbario-sonoro-004","Herbario|Sonoro","2024","herbario-sonoro-fotografia",1,"am",0],
 ["caminata-28","Caminata|Solidaria","2026","caminata-solidaria-fotografia",4,"ro",0],
 ["stem-1","Taller|STEM 1","2023","taller-stem-1-registro-fotografico",4,"cr",0,"55% 50%"],

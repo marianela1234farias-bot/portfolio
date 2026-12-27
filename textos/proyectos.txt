@@ -163,20 +163,21 @@ D Diseño gráfico de la campaña de Generación MJ en Marcos Juárez, 2026: pla
 
 #gaming-west-2026-videos | Video para Gaming West 2026
 T Gaming West 2026: videos del evento en Rafaela
-D Videos verticales de la Gaming West 2026 en la Universidad Nacional de Rafaela: torneos, esports, realidad virtual, stands y público.
-1 Video resumen de agradecimiento, con público, torneos y realidad virtual
-2 Video de la final de Street Fighter, con el público que aplaude
-3 Video de la final de Rocket League, con público y jugadores en el escenario
-4 Video de la experiencia esports, con jugadores frente a las computadoras
-5 !Video de la final de Just Dance, con dos personas que bailan ante el público
-6 !Video de realidad virtual, con participantes que usan los lentes
-7 Video de los finalistas de Mortal Kombat en el escenario
-8 Video del comienzo de los torneos, con partidas en pantalla grande
-9 Video de juegos desarrollados en Rafaela, con luces violetas
-10 Video de los stands del evento, con juegos retro y cabina de fotos
-11 Video de la pausa para comer, con el público en el campus
-12 Video 600 personas están disfrutando la Gaming West
-13 Video de agradecimiento a Sancor Salud, con el arco inflable en el campus
+D Reels e historias de la Gaming West 2026 en la Universidad Nacional de Rafaela: torneos, esports, realidad virtual, stands y público.
+1 Video de anuncio, con dos presentadores junto a las letras GW gigantes
+2 Video resumen de agradecimiento, con público, torneos y realidad virtual
+3 Video de la final de Street Fighter, con el público que aplaude
+4 Video de la final de Rocket League, con público y jugadores en el escenario
+5 Video de la experiencia esports, con jugadores frente a las computadoras
+6 !Video de la final de Just Dance, con dos personas que bailan ante el público
+7 !Video de realidad virtual, con participantes que usan los lentes
+8 Video de los finalistas de Mortal Kombat en el escenario
+9 Video del comienzo de los torneos, con partidas en pantalla grande
+10 Video de juegos desarrollados en Rafaela, con luces violetas
+11 Video de los stands del evento, con juegos retro y cabina de fotos
+12 Video de la pausa para comer, con el público en el campus
+13 Video 600 personas están disfrutando la Gaming West
+14 Video de agradecimiento a Sancor Salud, con el arco inflable en el campus
 
 #generacion-mj-videos | Video para Generación MJ
 T Generación MJ: videos de campaña, Marcos Juárez

@@ -109,7 +109,7 @@ for (const [clave, [slug, anio, piezas, copies = [], , notas = {}]] of Object.en
   // La galería escrita en la página; al cargar, el script la acomoda en filas como siempre
   const nota = (i) => (notas[i] ? `<p class="txt">${esc(notas[i])}</p>` : "");
   const obra = `<a href="/#${sec[0]}">${esc(sec[1])}</a><header><div><h1>${esc(nombre)}</h1><p>${esc(anio)}</p></div>${lugar.length ? `<p>${esc(lugar.join(", "))}</p>` : ""}</header><div id="filas"><div style="display:flex;flex-wrap:wrap;gap:8px">${
-    piezas.map((_, i) => `${nota(i)}<img loading="lazy" height="240" src="gal/${slug}/${i + 1}${video(i) ? "" : "-s"}.jpg" alt="${esc(alt[i])}">`).join("")}${nota(piezas.length)}</div>${copies.map((c) => `<p>${c}</p>`).join("")}</div>`;
+    piezas.map((_, i) => `${nota(i)}<img loading="lazy" height="240" src="gal/${slug}/${i + 1}${video(i) ? "" : "-s"}.jpg" alt="${esc(alt[i])}">`).join("")}${nota(piezas.length)}</div>${copies.filter(Boolean).map((c) => `<p>${c}</p>`).join("")}</div>`;
   h = cambia(h, /<main id="pared"([^>]*)><\/main>/, '<main id="pared" aria-label="Pared de afiches" hidden></main>');
   h = cambia(h, /<main id="obra" hidden><\/main>/, `<main id="obra">${obra}</main><script>self.TX=${json({ [slug]: { t: titulo, f: alt } })}</script>`);
 

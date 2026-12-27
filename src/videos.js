@@ -6,6 +6,12 @@ const fijar = (cuerpo, largo) => cuerpo.pipeThrough(new FixedLengthStream(largo)
 
 export default {
   async fetch(request, env) {
+    // Verificación de Search Console: Cloudflare redirige los .html a la dirección sin extensión; acá responde directo. No borrar.
+    const url = new URL(request.url);
+    if (/^\/google[0-9a-f]+\.html$/.test(url.pathname)) {
+      url.pathname = url.pathname.slice(0, -5);
+      return env.ASSETS.fetch(new Request(url, request));
+    }
     const pedido = new Request(request);
     pedido.headers.delete("range");
     const r = await env.ASSETS.fetch(pedido);

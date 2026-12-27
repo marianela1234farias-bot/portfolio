@@ -12,7 +12,8 @@
     "binding": "ASSETS",
     "not_found_handling": "404-page",
     "run_worker_first": [
-      "/gal/*/*.mp4"
+      "/gal/*/*.mp4",
+      "/google32397f0d383eec44.html"
     ]
   }
 }

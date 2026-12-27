@@ -53,9 +53,9 @@ D Reels para la hamburguesería Ummo Burger, 2025: planes con amigas, hamburgues
 1 Video de dos mujeres que comen hamburguesas y se sacan selfies
 2 Video de dos cajas de hamburguesas con papas, vistas desde arriba
 
-#gaming-west-2026 | Diseño para Gaming West 2026
-T Gaming West 2026: diseño gráfico para redes
-D Diseño gráfico y copies para Gaming West 2026, el evento de videojuegos del Campus UNRaf en Rafaela: anuncio, cronograma, cosplay e historias.
+#gaming-west-2026 | Diseño para Gaming West 4
+T Gaming West 4: diseño gráfico para redes
+D Diseño gráfico y copies para Gaming West 4 (2026), el evento de videojuegos del Campus UNRaf en Rafaela: anuncio, cronograma, cosplay e historias.
 1 Video del anuncio, con una máquina arcade
 2 Placa de anuncio con la fecha: sábado 1 de agosto, Campus UNRaf
 3 Portada del carrusel Postales de Cosplay
@@ -161,9 +161,9 @@ D Diseño gráfico de la campaña de Generación MJ en Marcos Juárez, 2026: pla
 27 Portada de reel del debate de candidatos: desarrollo productivo
 28 Portada de reel Una ciudad linda de transitar, con dos hombres
 
-#gaming-west-2026-videos | Video para Gaming West 2026
-T Gaming West 2026: videos del evento en Rafaela
-D Reels e historias de la Gaming West 2026 en la Universidad Nacional de Rafaela: torneos, esports, realidad virtual, stands y público.
+#gaming-west-2026-videos | Video para Gaming West 4
+T Gaming West 4: videos del evento en Rafaela
+D Reels e historias de Gaming West 4 en la Universidad Nacional de Rafaela, 2026: torneos, esports, realidad virtual, stands y público.
 1 Video de anuncio, con dos presentadores junto a las letras GW gigantes
 2 Video resumen de agradecimiento, con público, torneos y realidad virtual
 3 Video de la final de Street Fighter, con el público que aplaude

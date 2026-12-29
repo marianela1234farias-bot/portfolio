@@ -1559,6 +1559,123 @@ D Fotos de fútbol de la Liga Universitaria en el Predio La Redó, Rafaela, 2024
 29 Jugador lleva la pelota en las manos junto al árbitro
 30 Arquero ataja, visto desde atrás de la red
 
+#lea-yodici-recibida | Recibida
+T Recibida de Lea Yodici: fotos de graduación
+D Fotos de la recibida de Lea Yodici, Licenciatura en Turismo, en la Universidad Católica de Santiago del Estero, Rafaela, 2026: abrazos, espuma y humo azul.
+1 Mujer espera con un ramo de flores amarillas
+2 Amigos esperan en la vereda con un ramo
+3 Dos amigas se ríen mientras esperan
+4 Grupo de amigos charla en la vereda
+5 Joven de anteojos sonríe con los brazos abiertos
+6 Pareja se ríe con latas de espuma en la mano
+7 Joven de remera bordó con un ramo de latas
+8 Amiga se ríe mientras saluda
+9 Joven de perfil con un ramo de flores lilas
+10 Pareja sonríe con el birrete en la mano
+11 Mujer sonríe con el celular en la mano
+12 Familiares esperan con flores y un marco para fotos
+13 Familia y amigos reunidos en la vereda
+14 Joven mira hacia arriba entre sus amigos
+15 Grupo de amigos se ríe en la espera
+16 Dos mujeres se ríen sentadas
+17 Joven de naranja sentado junto a una mujer con flores
+18 Joven saca una selfie en la vereda
+19 Hombre de chomba celeste en la espera
+20-23 Familia y amigos posan juntos en la vereda
+24 Hombre mira un ramo de flores
+25 Dos graduadas salen aplaudiendo del auditorio
+26 Graduada sonríe en el pasillo de la universidad
+27-28 Dos graduadas bajan la escalera de la universidad
+29 Graduada sonríe al pie de la escalera
+30-31 Amigos aplauden y gritan al recibirla
+32 Familia y amigos festejan la llegada
+33 Abrazo con un ramo de flores
+34-36 Abrazo bajo el cartel de la Universidad Católica
+37 Abrazo en la entrada de la universidad
+38 Hombre le entrega un ramo de flores a la graduada
+39-44 Graduada recibe el abrazo de sus amigos y su familia
+45 Graduada se emociona frente a la entrada
+46 Primer plano de la graduada sonriendo
+47 Graduada con su marco frente a la universidad
+48-49 Dos graduadas posan con sus marcos
+50-52 Graduada con el marco Me recibí, Licenciatura en Turismo
+53 Graduada se acomoda la banda Me recibí
+54-56 Graduada posa con la banda Me recibí
+57-58 Graduada con la banda y un ramo de flores
+59 Primer plano de la vincha Me recibí
+60-61 Dos graduadas con tutú listas para el festejo
+62 Graduada cubierta de espuma
+63-64 Amigos le tiran espuma y polvo de color
+65-66 Graduada con una bengala de humo violeta
+67 Lluvia de espuma sobre la graduada
+68-69 Graduada entre el humo violeta
+70-71 Graduada baila cubierta de espuma
+72-73 Graduada con el marco, pintada y con espuma
+74 Graduada se ríe con la cara pintada
+75-76 Dos graduadas pintadas frente a la universidad
+77-79 Graduada pintada con el marco Me recibí
+80-82 Dos graduadas festejan en el baúl de una camioneta
+83-86 Caravana por la ciudad en el baúl de la camioneta
+87 Dos graduadas corren por el bulevar
+88-90 Dos graduadas con humo azul en la plaza
+91 Dos graduadas caminan entre el humo violeta
+92-93 Graduada levanta una bengala de humo azul
+94-95 Graduada baila en la calle con su marco
+96 Graduada con humo azul en la avenida
+97 Graduada frente a un monumento de noche
+98-100 Graduada con el brazo en alto y humo azul
+101 Graduada levanta la bengala en el festejo
+102 Dos graduadas sentadas en el baúl de la camioneta
+103-105 La caravana vista desde otro auto
+106 Dos graduadas se ríen en la puerta de un local
+107-109 Graduada con el marco en la puerta de un local
+110 Dos graduadas posan frente al local de noche
+
+#juli-ruppen-recibida | Recibida
+T Recibida de Juli Ruppen: fotos de graduación
+D Fotos de la recibida de Juli Ruppen, Técnica en Entrenamiento Deportivo, en la Universidad Nacional de Rafaela, 2026: aula, espuma y humo violeta.
+1 Dos amigas posan con el marco Tec. en Entrenamiento Deportivo
+2 Estudiantes sentados en el aula
+3 Familia posa en el hall de la universidad
+4 Aula durante la presentación
+5 Foto grupal de estudiantes en el aula
+6 Estudiantes escuchan en el aula
+7-8 Graduada posa con su marco violeta
+9 !Amigos le tiran espuma a la graduada
+10-11 Graduada entre espuma y harina
+12 Amiga le tira harina a la graduada
+13 Graduada de espaldas cubierta de espuma
+14 Graduada se ríe entre la harina
+15-16 Amigas le tiran espuma a la graduada
+17-19 Graduada bajo una lluvia de espuma
+20 Graduada sonríe con el brazo en alto, cubierta de espuma
+21-23 Graduada camina cubierta de espuma
+24 Graduada con su marco y humo violeta
+25-29 Graduada levanta una bengala de humo violeta
+30 Amigos filman a la graduada con el celular
+31-32 Graduada festeja con el brazo en alto
+33 Amigas le tiran polvo rosa a la graduada
+34-35 Graduada sonríe con el marco, cubierta de color
+
+#flor-barreto-recibida | Recibida
+T Recibida de Flor Barreto: fotos de graduación
+D Fotos de la recibida de Flor Barreto, Licenciada en Relaciones del Trabajo, en la Universidad Nacional de Rafaela, 2026: espuma, color y brindis.
+1 Amigas le tiran espuma a la graduada en la entrada
+2 !Festejo con espuma en la entrada de la universidad
+3-7 !Familia y amigos le tiran espuma y color a la graduada
+8 !Ronda de festejo en la vereda de la universidad
+9 !Le tiran polvo de color a la graduada
+10 !Graduada cubierta de espuma en la entrada
+11 !Amiga festeja mientras le tira espuma
+12 Amigas le tiran color a la graduada
+13 !Festejo con espuma entre los autos
+14-15 !Graduada juega con espuma y color
+16-17 !Le tiran más espuma a la graduada
+18-19 Graduada con el marco Relaciones del Trabajo
+20 Graduada acostada en el piso, cubierta de color
+21-22 !Graduada brinda y toma de la botella
+23 Graduada toma de la botella, cubierta de color
+
 #recibida-de-cata-pavletich | Recibida
 T Recibida de Cata Pavletich: fotos de graduación
 D Fotos de la recibida de Cata Pavletich en la Universidad Nacional de Rafaela, 2025: la defensa del trabajo final, los abrazos y el festejo.
